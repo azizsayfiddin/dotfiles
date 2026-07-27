@@ -38,7 +38,6 @@ binds {
     Mod+K { spawn "helium" "--password-store=basic"; }
     Ctrl+M { spawn "dash" "-c" "rofi -modi clipboard:~/git/cliphist/contrib/cliphist-rofi-img -show clipboard -show-icons" ;}
     Mod+Space { spawn "rofi" "-show" "window" "-show-icons" ;}
-    Mod+N { spawn "swaync-client" "-t" "-sw" ;}
     Ctrl+Apostrophe { spawn "bemoji" "--noline" "--clip" ;}
 
     Mod+Shift+P { power-off-monitors; }

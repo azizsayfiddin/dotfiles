@@ -414,8 +414,11 @@ require('lazy').setup({
     config = function()
       require('gruvbox').setup {}
       vim.cmd.colorscheme 'gruvbox'
-      local current_hour = os.date('*t').hour
-      if current_hour >= 17 or current_hour < 5 then
+
+      -- os.date('%H%M') returns a string like "1730", converted to number 1730
+      local current_time = tonumber(os.date('%H%M'))
+
+      if current_time >= 1730 or current_time < 500 then
         vim.o.background = 'dark'
       else
         vim.o.background = 'light'

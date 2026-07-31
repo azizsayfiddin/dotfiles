@@ -415,7 +415,7 @@ require('lazy').setup({
       require('gruvbox').setup {}
       vim.cmd.colorscheme 'gruvbox'
       local current_hour = os.date('*t').hour
-      if current_hour >= 19 or current_hour < 5 then
+      if current_hour >= 17 or current_hour < 5 then
         vim.o.background = 'dark'
       else
         vim.o.background = 'light'

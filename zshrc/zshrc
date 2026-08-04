@@ -1,6 +1,3 @@
-if [ "$(tty)" = "/dev/tty1" ]; then
-    niri-session
-fi
 ZSH_COMPDUMP="${ZDOTDIR:-$HOME}/.zcompdump"
 
 autoload -Uz compinit

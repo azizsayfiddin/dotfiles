@@ -30,26 +30,38 @@ source "${ZINIT_HOME}/zinit.zsh"
 
 zinit ice depth=1; zinit light romkatv/powerlevel10k
 
-zinit light zsh-users/zsh-autosuggestions
-
-zinit light zsh-users/zsh-history-substring-search
-
-zinit ice silent; zinit light Aloxaf/fzf-tab
-
-zinit snippet OMZP::sudo
-zinit snippet OMZP::git
-
-zinit light zsh-users/zsh-syntax-highlighting
-
 ZSH_COMPDUMP="${ZDOTDIR:-$HOME}/.zcompdump"
+autoload -Uz compinit
 
-autoload -Uz compinit && compinit -d "$ZSH_COMPDUMP"
+if [[ -s "$ZSH_COMPDUMP" && -z $(find "$ZSH_COMPDUMP" -mtime +1 2>/dev/null) ]]; then
+  compinit -C -d "$ZSH_COMPDUMP"
+else
+  compinit -d "$ZSH_COMPDUMP"
+fi
 
 if [[ ! -f "$ZSH_COMPDUMP.zwc" || "$ZSH_COMPDUMP" -nt "$ZSH_COMPDUMP.zwc" ]]; then
   zcompile "$ZSH_COMPDUMP"
 fi
 
 zinit cdreplay -q
+
+zinit ice wait"0" lucid
+zinit light zsh-users/zsh-autosuggestions
+
+zinit ice wait"0" lucid
+zinit light zsh-users/zsh-history-substring-search
+
+zinit ice wait"0" lucid
+zinit light Aloxaf/fzf-tab
+
+zinit ice wait"0" lucid
+zinit snippet OMZP::sudo
+
+zinit ice wait"0" lucid
+zinit snippet OMZP::git
+
+zinit ice wait"0" lucid
+zinit light zsh-users/zsh-syntax-highlighting
 
 [[ ! -f ~/.dotfiles/zshrc/.p10k.zsh ]] || source ~/.dotfiles/zshrc/.p10k.zsh
 
@@ -63,8 +75,17 @@ zstyle ':completion:*' list-colors "${(s.:.)LS_COLORS}"
 zstyle ':completion:*' menu no
 zstyle ':fzf-tab:complete:cd:*' fzf-preview 'ls --color $realpath'
 
-eval "$(zoxide init --cmd cd zsh)"
-eval "$(fzf --zsh)"
+mkdir -p ~/.cache/zsh-init
+
+if [[ ! -f ~/.cache/zsh-init/zoxide.zsh || $(command -v zoxide) -nt ~/.cache/zsh-init/zoxide.zsh ]]; then
+  zoxide init --cmd cd zsh > ~/.cache/zsh-init/zoxide.zsh
+fi
+source ~/.cache/zsh-init/zoxide.zsh
+
+if [[ ! -f ~/.cache/zsh-init/fzf.zsh || $(command -v fzf) -nt ~/.cache/zsh-init/fzf.zsh ]]; then
+  fzf --zsh > ~/.cache/zsh-init/fzf.zsh
+fi
+source ~/.cache/zsh-init/fzf.zsh
 
 bindkey -r "^[c"
 bindkey -r "^T"

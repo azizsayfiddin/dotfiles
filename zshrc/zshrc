@@ -30,6 +30,11 @@ source "${ZINIT_HOME}/zinit.zsh"
 
 zinit ice depth=1; zinit light romkatv/powerlevel10k
 
+# 1. Load completion-providing plugins BEFORE compinit
+zinit snippet OMZP::sudo
+zinit snippet OMZP::git
+
+# 2. Run compinit
 ZSH_COMPDUMP="${ZDOTDIR:-$HOME}/.zcompdump"
 autoload -Uz compinit
 
@@ -43,22 +48,16 @@ if [[ ! -f "$ZSH_COMPDUMP.zwc" || "$ZSH_COMPDUMP" -nt "$ZSH_COMPDUMP.zwc" ]]; th
   zcompile "$ZSH_COMPDUMP"
 fi
 
+# 3. Replay completion definitions AFTER compinit and plugins
 zinit cdreplay -q
 
-zinit ice wait"0" lucid
+# 4. Load completion UI & interactive plugins WITHOUT wait"0" so they are instantly ready
+zinit light Aloxaf/fzf-tab
 zinit light zsh-users/zsh-autosuggestions
 
+# 5. Deferred plugins (safe to load asynchronously)
 zinit ice wait"0" lucid
 zinit light zsh-users/zsh-history-substring-search
-
-zinit ice wait"0" lucid
-zinit light Aloxaf/fzf-tab
-
-zinit ice wait"0" lucid
-zinit snippet OMZP::sudo
-
-zinit ice wait"0" lucid
-zinit snippet OMZP::git
 
 zinit ice wait"0" lucid
 zinit light zsh-users/zsh-syntax-highlighting

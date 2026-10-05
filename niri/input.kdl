@@ -3,13 +3,13 @@ input {
         repeat-delay 600
         repeat-rate 50
         xkb {
-            layout "us,ru(mac)"
+            layout "us(altgr-intl),ru,uz(basic)"
         }
-        numlock
     }
 
     touchpad {
         dwt
+        tap
         scroll-factor 0.2
         natural-scroll
         accel-speed 0.0
@@ -18,6 +18,9 @@ input {
 
     mouse {
         natural-scroll
+        //scroll-method "on-button-down"
+        scroll-button 275
+        accel-profile "flat"
     }
 
     trackpoint {
@@ -26,5 +29,5 @@ input {
         accel-profile "flat"
     }
 
-    focus-follows-mouse max-scroll-amount="0%"
+    focus-follows-mouse // max-scroll-amount="0%"
 }

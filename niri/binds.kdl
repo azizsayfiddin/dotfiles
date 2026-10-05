@@ -1,42 +1,53 @@
 binds {
-    XF86Launch5 { spawn-sh "niri msg action switch-layout 1"; }
-    XF86Tools { spawn-sh "niri msg action switch-layout 0"; }
+    Mod+Shift+Alt+C { debug-toggle-damage; }
+    Mod+Shift+Alt+S { toggle-debug-tint; }
+    mod+z {spawn "~/.cargo/bin/shmooz";}
+    mod+b {expand-column-to-available-width;}
+    mod+n {switch-preset-column-width;}
+    XF86Launch6 { switch-layout "2"; }
+    XF86Launch5 { switch-layout "1"; }
+    XF86Tools { switch-layout "0"; }
     Mod+Escape { toggle-keyboard-shortcuts-inhibit; }
     Mod+comma { spawn "gnome-clocks"; }
     Mod+J {spawn "zathura" "~/Documents/books/social/emotional-intellect/nonviolent-communication/Nonviolent Communication 2015.pdf";}
     Mod+Return { spawn "footclient"; }
-    Mod+D { close-window; }
-    Mod+B { close-window; }
-    Mod+W { toggle-window-floating;}
+//    Mod+D { close-window; }
+    Mod+M { close-window; }
+    Mod+S repeat=false { toggle-overview; }
+    Mod+V { toggle-window-floating;}
+    Mod+G { switch-focus-between-floating-and-tiling;}
+    Mod+L { spawn "systemctl" "suspend";}
+    Mod+q { spawn "systemctl" "poweroff";}
+    Mod+t { power-off-monitors;}
+    mod+d { spawn "/usr/lib/hyprwhspr/config/hyprland/hyprwhspr-tray.sh" "record"; }
 
-    Mod+WheelScrollDown cooldown-ms=150 { focus-workspace-down; }
-    Mod+WheelScrollUp cooldown-ms=150 { focus-workspace-up; }
+    Mod+Shift+WheelScrollDown cooldown-ms=150 { focus-workspace-down; }
+    Mod+Shift+WheelScrollUp cooldown-ms=150 { focus-workspace-up; }
+    Mod+WheelScrollDown cooldown-ms=150 { focus-column-left; }
+    Mod+WheelScrollUp cooldown-ms=150 { focus-column-right ; }
     Mod+O   { focus-workspace-down; }
     Mod+U   { focus-workspace-up; }
     Mod+Shift+A     { focus-monitor-down; }
     Mod+Shift+E     { focus-monitor-up; }
     Alt+I { focus-monitor-right; }
+    Alt+A { focus-monitor-right; }
     Alt+H { focus-monitor-left; }
     Mod+H { focus-column-left; }
     Mod+I { focus-column-right; }
+    Mod+A { focus-column-right; }
     Mod+Left { focus-column-left; }
     Mod+Right { focus-column-right; }
-
-    //Mod+T { spawn "~/.config/niri/scripts/focus.sh" "telegram";}
-    Mod+S { spawn "systemctl" "suspend";}
-    Mod+C { power-off-monitors;}
 
     Alt+F { maximize-column; }
     Mod+F { maximize-window-to-edges; }
     Mod+Shift+F { fullscreen-window; }
 
-    Ctrl+Space { spawn "rofi" "-show" "drun" "-show-icons"; }
     Mod+R { spawn "rofi" "-show" "drun" "-show-icons" ; }
 
     Ctrl+Alt+L { spawn "swaylock"; }
     Mod+P { spawn "zen-browser" "-P" "aziz"; }
     Mod+K { spawn "helium" "--password-store=basic"; }
-    Ctrl+M { spawn "dash" "-c" "rofi -modi clipboard:~/git/cliphist/contrib/cliphist-rofi-img -show clipboard -show-icons" ;}
+    Mod+C { spawn "dash" "-c" "rofi -modi clipboard:~/git/cliphist/contrib/cliphist-rofi-img -show clipboard -show-icons" ;}
     Mod+Space { spawn "rofi" "-show" "window" "-show-icons" ;}
     Ctrl+Apostrophe { spawn "bemoji" "--noline" "--clip" ;}
 
@@ -45,7 +56,6 @@ binds {
     Mod+Shift+H { move-column-left; }
     Mod+Shift+I { move-column-right; }
 
-    Mod+T repeat=false { toggle-overview; }
 
     Mod+Shift+Slash { show-hotkey-overlay; }
 
@@ -72,7 +82,7 @@ binds {
     Mod+Backspace { focus-workspace-previous; }
 
     Print { screenshot; }
-    Ctrl+Print { screenshot-screen; }
+    Ctrl+Print { screenshot-screen show-pointer=false; }
     Alt+Print { screenshot-window; }
 
     super+Shift+M { quit; }

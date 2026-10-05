@@ -1,34 +1,38 @@
 spawn-at-startup "/usr/libexec/geoclue-2.0/demos/agent"
-spawn-at-startup "dash" "-c" "wl-paste --type text --watch cliphist store"
-spawn-at-startup "dash" "-c" "wl-paste --type image --watch cliphist store"
+spawn-at-startup "dash" "-c" "wl-paste --type text --watch /home/aziz/Documents/go/bin/cliphist store"
+spawn-at-startup "dash" "-c" "wl-paste --type image --watch /home/aziz/Documents/go/bin/cliphist store"
 //spawn-at-startup "swayidle"
 spawn-at-startup "solaar" "--window=hide"
 spawn-at-startup "foot" "--server"
 spawn-at-startup "kdeconnectd"
-spawn-at-startup "easyeffects" "--gapplication-service"
+//spawn-at-startup "easyeffects" "--gapplication-service"
+spawn-at-startup "/usr/lib/polkit-gnome/polkit-gnome-authentication-agent-1"
+//spawn-at-startup "keepassxc"
+spawn-at-startup "udiskie"
 spawn-at-startup "noctalia"
+spawn-at-startup "dash" "-c" "echo 0 | sudo tee /sys/class/leds/*/brightness"
 
 screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 
 environment {
-    DISPLAY ":0"
-    QT_QPA_PLATFORMTHEME "xdgdesktopportal:qt5ct:qt6ct"
+    QT_QPA_PLATFORMTHEME "xdgdesktopportal:qt6ct:qt5ct"
     QT_AUTO_SCREEN_SCALE_FACTOR "1"
+    QT_SCALE_FACTOR "1"
     QT_QPA_PLATFORM "wayland;xcb"
     QT_WAYLAND_DISABLE_WINDOWDECORATION "1"
     QT_IM_MODULES "wayland;fcitx;ibus"
     XCURSOR_SIZE "32"
     XDG_BACKEND "wayland"
-    XDG_CURRENT_DESKTOP "Niri"
+    XDG_CURRENT_DESKTOP "niri"
     XDG_SESSION_TYPE "wayland"
-    XDG_SESSION_DESKTOP "Niri"
+    XDG_SESSION_DESKTOP "niri"
     //SDL_VIDEODRIVER "wayland,x11"
     CLUTTER_BACKEND "wayland"
     ELECTRON_OZONE_PLATFORM_HINT "wayland"
     BEMOJI_PICKER_CMD "rofi -dmenu -i -case-smart"
     MOZ_ENABLE_WAYLAND "1"
-    GDK_BACKEND "wayland,x11"
-    GDK_SCALE "2.4"
+    //GDK_BACKEND "wayland"
+    //GDK_SCALE "2.4"
 }
 cursor {
     xcursor-theme "Bibata-Modern-Classic"
@@ -38,4 +42,7 @@ cursor {
 }
 hotkey-overlay {
     skip-at-startup
+}
+debug {
+    force-tearing
 }

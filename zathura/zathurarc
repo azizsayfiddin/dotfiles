@@ -18,10 +18,10 @@ set zoom-max 9999
 # recolor-lightcolor: Maps to the "page" background in PDFs
 # recolor-darkcolor: Maps to the "ink/text" in PDFs
 
-set default-bg "#3b3b3b"
+set default-bg "#000000"
 set default-fg "#e0e0e0"
 
-set recolor true
+#set recolor true
 set recolor-reverse-video false
 set recolor-lightcolor "#3b3b3b"
 set recolor-darkcolor "#e0e0e0"

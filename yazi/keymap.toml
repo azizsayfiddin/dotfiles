@@ -1,5 +1,9 @@
 [mgr]
 keymap = [
+  { on = "H", run = "back", desc = "Back to previous directory" },
+  { on = "L", run = "forward", desc = "Forward to next directory" },
+  { on = ["g", "f"], run = "follow", desc = "Follow hovered symlink" },
+  { on = "w", run = "tasks:show", desc = "Show task manager" },
   { on = "h", run = "leave", desc = "Back to the parent directory" },
   { on = "i", run = "enter", desc = "Enter the child directory" },
   { on = "<Left>", run = "leave", desc = "Back to the parent directory" },
@@ -9,6 +13,7 @@ keymap = [
   { on = "<Up>", run = "arrow prev", desc = "Previous file" },
   { on = "<Down>", run = "arrow next", desc = "Next file" },
   { on = "q", run = "quit", desc = "Quit the process" },
+  { on = "<C-c>", run = "quit", desc = "Quit the process" },
   { on = "r", run = "rename --cursor=before_ext", desc = "Rename selected file(s)" },
   { on = "o", run = "open", desc = "Open selected files" },
   { on = "O", run = "open --interactive", desc = "Open selected files interactively" },
@@ -51,7 +56,7 @@ keymap = [
   { on = [",", "S"], run = ["sort size --reverse=yes", "linemode size"], desc = "Sort by size (reverse)" },
   { on = ".", run = "hidden toggle", desc = "Toggle the visibility of hidden files" },
   { on = ["c", "c"], run = "copy path", desc = "Copy the file path" },
-  { on = ["c", "d"], run = "copy dirname", desc = "Copy the directory path" },
+  { on = ["c", "d"], run = "copy dirpath", desc = "Copy the directory path" },
   { on = ["c", "f"], run = "copy filename", desc = "Copy the filename" },
   { on = ["c", "n"], run = "copy name_without_ext", desc = "Copy the filename without extension" },
   { on = "s", run = "search --via=fd", desc = "Search files by name via fd" },

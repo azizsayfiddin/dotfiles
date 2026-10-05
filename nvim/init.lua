@@ -1,4 +1,5 @@
 vim.o.foldcolumn = '0'
+vim.opt.foldlevelstart = 99
 vim.o.signcolumn = 'auto'
 vim.o.relativenumber = false
 vim.o.number = true
@@ -32,6 +33,15 @@ vim.o.wrapscan = false
 vim.o.hlsearch = true
 vim.o.incsearch = true
 vim.o.showcmd = false
+--vim.g.loaded_netrw = 1
+--vim.g.loaded_netrwPlugin = 1
+
+--vim.pack.add({
+--  { src = 'https://github.com/nvim-tree/nvim-web-devicons' },
+--  { src = 'https://github.com/nvim-tree/nvim-tree.lua' },
+--})
+--
+--require("nvim-tree").setup()
 
 vim.schedule(function()
   vim.o.clipboard = 'unnamedplus'
@@ -67,6 +77,7 @@ map('i', '<C-s>', '<Esc>:w<CR>gi', opts)
 map('v', '<C-s>', '<Esc>:w<CR>gv', opts)
 map('n', '<Esc>', '<cmd>nohlsearch<CR>', opts)
 
+vim.keymap.set('n', '<C-l>', ':Lazy<CR>')
 vim.keymap.set('n', ';', ':')
 vim.keymap.set('n', 'gn', 'ga')
 vim.keymap.set('n', '<C-a>', '0ggvG$')
@@ -103,8 +114,47 @@ local rtp = vim.opt.rtp
 rtp:prepend(lazypath)
 
 require('lazy').setup({
+  {
+    'lambdalisue/vim-suda',
+    init = function()
+      vim.g.suda_smart_edit = 1
+    end,
+  },
   'NMAC427/guess-indent.nvim',
 
+  -- Lua
+  {
+    "folke/zen-mode.nvim",
+    keys = {
+      { "<leader>z", "<cmd>ZenMode<CR>", desc = "Toggle Zen Mode" },
+    },
+    opts = {
+      window = {
+        backdrop = 1,
+        width = 1,
+        height = 1,
+        options = {
+          signcolumn = "no",
+          number = false,
+          foldcolumn = "0",
+        },
+      },
+      plugins = {
+        options = {
+          enabled = true,
+          ruler = false,
+          showcmd = false,
+          laststatus = 0,
+          cmdheight = 0,
+          showtabline = 0,
+        },
+        twilight = { enabled = true },
+        gitsigns = { enabled = false },
+        tmux = { enabled = false },
+        todo = { enabled = false },
+      },
+    },
+  },
   {
     'nvim-telescope/telescope.nvim',
     event = 'VimEnter',
@@ -325,7 +375,7 @@ require('lazy').setup({
       },
     },
     opts = {
-      notify_on_error = false,
+      notify_on_error = true,
       format_on_save = function(bufnr)
         local disable_filetypes = { c = true, cpp = true }
         if disable_filetypes[vim.bo[bufnr].filetype] then
@@ -342,7 +392,10 @@ require('lazy').setup({
         json = { 'biome' },
         jsonc = { 'biome' },
         nix = { 'alejandra' },
-        kdl = { 'kdlfmt' },
+        sh = { 'shfmt' },
+        html = { 'prettier' },
+        c = { 'clang-format' },
+        cpp = { 'clang-format' }
       },
     },
   },
@@ -420,13 +473,6 @@ require('lazy').setup({
       local ts = require('nvim-treesitter')
 
       ts.setup({})
-
-      local ensure_installed = {
-        'bash', 'c', 'diff', 'html', 'lua', 'luadoc',
-        'markdown', 'markdown_inline', 'query', 'vim', 'vimdoc',
-      }
-
-      ts.install(ensure_installed)
 
       vim.api.nvim_create_autocmd('FileType', {
         pattern = { '*' },

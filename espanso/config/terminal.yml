@@ -1,0 +1,2 @@
+filter_class: "(?i)(gnome-terminal|kitty|alacritty|foot|wezterm|tilix|xterm|konsole|ghostty|ptyxis)"
+paste_shortcut: CTRL+SHIFT+V

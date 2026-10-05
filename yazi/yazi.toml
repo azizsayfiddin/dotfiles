@@ -1,4 +1,14 @@
+[preview]
+wrap = "yes"
 [mgr]
 sort_dir_first = false
 sort_by = "mtime"
 sort_reverse = true
+
+[manager]
+mouse_events = ["click", "scroll", "touch", "move", "drag"]
+
+[opener]
+open = [
+  { run = "xdg-open %s1", desc = "Open", for = "linux" },
+]

@@ -4,7 +4,8 @@ swayimg.decoration = true                              -- window title/buttons/b
 swayimg.overlay = false                                -- window overlay mode
 swayimg.exif_orientation = true                        -- image orientation by EXIF
 swayimg.dnd_button = "MouseRight"                      -- drag-and-drop mouse button
-swayimg.set_format_params('raw', { camera_wb = true }) -- use camera white balance
+swayimg.format_conf = { raw = {camera_wb = true} }
+swayimg.set_window_size(400, 200)
 
 --------------------------------------------------------------------------------
 -- Image list configuration
@@ -36,6 +37,7 @@ swayimg.on_window_resize(function()
   swayimg.viewer.set_fix_position("center")
   swayimg.viewer.set_fix_scale("fit")
 end)
+swayimg.dnd_button = "MouseLeft"
 swayimg.viewer.default_scale = "fit"                            -- default image scale
 swayimg.viewer.default_position = "center"                      -- default image position
 swayimg.viewer.drag_button = "MouseLeft"                        -- mouse button to drag image
@@ -47,22 +49,6 @@ swayimg.viewer.pinch_factor = 1.0                               -- pinch gesture
 swayimg.viewer.mark_color = 0xff808080                          -- mark icon color
 swayimg.viewer.set_window_background(0xff000000)                -- window background color
 swayimg.viewer.set_image_chessboard(20, 0xff333333, 0xff4c4c4c) -- chessboard
-swayimg.viewer.set_text("topleft", {                            -- top left text block scheme
-  "File:\t{name}",
-  "Format:\t{format}",
-  "File size:\t{sizehr}",
-  "File time:\t{time}",
-  "EXIF date:\t{meta.Exif.Photo.DateTimeOriginal}",
-  "EXIF camera:\t{meta.Exif.Image.Model}"
-})
-swayimg.viewer.set_text("topright", { -- top right text block scheme
-  "Image:\t{list.index} of {list.total}",
-  "Frame:\t{frame.index} of {frame.total}",
-  "Size:\t{frame.width}x{frame.height}"
-})
-swayimg.viewer.set_text("bottomleft", { -- bottom left text block scheme
-  "Scale:\t{scale}"
-})
 
 -- exit from application
 swayimg.viewer.on_key("Escape", function()
@@ -82,12 +68,12 @@ swayimg.viewer.on_key("Return", function()
   swayimg.mode = "gallery"
 end)
 -- switch to slide show mode
-swayimg.viewer.on_key("s", function()
+swayimg.viewer.on_key("t", function()
   swayimg.set_mode("slideshow")
 end)
 
 -- show/hide text overlay
-swayimg.viewer.on_key("t", function()
+swayimg.viewer.on_key("s", function()
   swayimg.text.visible = not swayimg.text.visible
 end)
 
@@ -217,7 +203,7 @@ swayimg.slideshow.timeout = 5                       -- timeout to switch image
 swayimg.slideshow.default_scale = "fit"             -- default image scale
 swayimg.slideshow.history = 0                       -- number of the history cache
 swayimg.slideshow.set_window_background("auto")     -- window background mode
-swayimg.slideshow.set_text("topleft", { "{name}" }) -- top left text block scheme
+swayimg.slideshow.text = { topleft = { "{name}" } } -- text layer scheme
 
 -- switch to viewer mode
 swayimg.slideshow.on_key("s", function()
@@ -242,12 +228,14 @@ swayimg.gallery.cache = 100                   -- number of thumbnails stored in 
 swayimg.gallery.preload = false               -- preloading invisible thumbnails
 swayimg.gallery.embedded_thumb = true         -- use embedded thumbnails
 swayimg.gallery.pstore = false                -- enable persistent storage for thumbnails
-swayimg.gallery.set_text("topleft", {         -- top left text block scheme
-  "File:\t{name}"
-})
-swayimg.gallery.set_text("topright", { -- top right text block scheme
-  "{list.index} of {list.total}"
-})
+swayimg.gallery.text = {                      -- text layer scheme
+  topleft = {
+    "File:\t{name}"
+  },
+  topright = {
+    "{list.index} of {list.total}"
+  }
+}
 
 -- exit from application
 swayimg.gallery.on_key("Escape", function()

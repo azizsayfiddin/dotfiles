@@ -1,6 +1,7 @@
 alias -s txt=nvim html=nvim conf=nvim
 alias t=nmas
 
+alias h=\$EDITOR
 alias e=\$EDITOR
 alias edit=\$EDITOR
 alias nano=\$EDITOR
@@ -47,7 +48,7 @@ alias stutus="systemctl --user status"
 
 alias pm=pulsemixer
 alias am=alsamixer
-alias rt="radeontop --color"
+alias rt="sudo radeontop --color"
 alias iao="cat /sys/class/power_supply/AC/online"
 alias sps="swapon --show"
 alias dl="echo 0 | sudo tee /sys/class/leds/*/brightness"
@@ -191,9 +192,9 @@ cfs () {
 alias sfs="cat /proc/acpi/ibm/fan"
 alias ge="gemini"
 alias wcc="warp-cli connect"
-alias ws="warp-cli status"
+alias -g ws="warp-cli status"
 alias wd="warp-cli disconnect"
 alias oc="opencode"
 alias k=kanata
 alias a=alejandra
-alias h="sudo htop"
+alias p="sudo htop"

@@ -1,0 +1,1281 @@
+Script started on 2026-08-12 17:47:15+05:00 [TERM="xterm-256color" TTY="/dev/pts/3" COLUMNS="54" LINES="31"]
+[0m[49m[39m[27m[24m[K
+[1A7[0m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[?2004h[?25l8[0m[49m[39m[27m[24m[J[0m[27m[24m[J[0m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[39C[0m[49m[39m[39D[?25h[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[31C[0m[49m[39m[31D[?25h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hl[1m[31ml[0m[39m[1m[31ml[0m[39m[90ms[39m[1m[31ml[1m[31ms[0m[39m[0m[32ml[0m[32ms[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mls[39m[K[?25h
+[0m[01;31mKeyboard-Remapping.tar.gz[0m  [01;34mnewsboat[0m
+Xresources                 [01;34mniri[0m
+alsamixer.rc               [01;34mnvim[0m
+[01;34mbat[0m                        [01;34mparu[0m
+[01;34mcmus[0m                       pulsemixer.cfg
+[01;34meww[0m                        [01;34mrofi[0m
+[01;34mfish[0m                       [01;34mswayidle[0m
+[01;34mfoot[0m                       [01;34mswayimg[0m
+[01;34mfuzzel[0m                     [01;34mswaylock[0m
+[01;34mghostty[0m                    [01;34msystemd[0m
+[01;34mhelix[0m                      [01;34mtealdeer[0m
+[01;34mhypr[0m                       topgrade.toml
+init.vim                   typescript
+[01;34mkeepassxc[0m                  [01;34mvim[0m
+[01;34mkeyboard[0m                   [01;34mwaybar[0m
+[01;34mkitty[0m                      [01;34myazi[0m
+lesskey                    [01;34mzathura[0m
+[01;34mmango[0m                      [01;34mzathura.bak[0m
+[01;34mmpv[0m                        [01;34mzshrc[0m
+[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hh[32mh[39m[32mh[32mt[39m[1m[31mh[1m[31mt[0m[39m[90mml.html[39m[?25l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [1m[31mht[0m[39m[90mml.html[39m[K[?25h[?2004l
+[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[31m❯[0m[31m[49m[31m[0m[31m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[21C[0m[49m[38;5;226mSIGINT(2)[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[31m❯[0m[31m[49m[31m[0m[31m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[21C[0m[49m[38;5;226mSIGINT(2)[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[39m[30D[?25hc[4mc[24m[4mc[24m[90mlear[39m[4mc[39m[4ml[24m[24m[1m[31mc[24m[1m[31ml[0m[39m[1m[31mc[1m[31ml[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mr[0m[39m[0m[32mc[0m[32ml[0m[32me[0m[32ma[0m[32mr[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[31m❯[0m[31m[49m[39m[27m[24m [32mclear[39m[K[?25h
+[H[2J[3J[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hc[4mc[24m[4mc[24m[90mlear[39m[4mc[39m[4ml[24m[24m[1m[31mc[24m[1m[31ml[0m[39m[1m[31mc[1m[31ml[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mr[0m[39m[0m[32mc[0m[32ml[0m[32me[0m[32ma[0m[32mr[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mclear[39m[K[?25h
+[H[2J[3J[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hl[1m[31ml[0m[39m[1m[31ml[0m[39m[90ms[39m[1m[31ml[1m[31ms[0m[39m[0m[32ml[0m[32ms[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mls[39m[K[?25h
+[0m[01;31mKeyboard-Remapping.tar.gz[0m  [01;34mnewsboat[0m
+Xresources                 [01;34mniri[0m
+alsamixer.rc               [01;34mnvim[0m
+[01;34mbat[0m                        [01;34mparu[0m
+[01;34mcmus[0m                       pulsemixer.cfg
+[01;34meww[0m                        [01;34mrofi[0m
+[01;34mfish[0m                       [01;34mswayidle[0m
+[01;34mfoot[0m                       [01;34mswayimg[0m
+[01;34mfuzzel[0m                     [01;34mswaylock[0m
+[01;34mghostty[0m                    [01;34msystemd[0m
+[01;34mhelix[0m                      [01;34mtealdeer[0m
+[01;34mhypr[0m                       topgrade.toml
+init.vim                   typescript
+[01;34mkeepassxc[0m                  [01;34mvim[0m
+[01;34mkeyboard[0m                   [01;34mwaybar[0m
+[01;34mkitty[0m                      [01;34myazi[0m
+lesskey                    [01;34mzathura[0m
+[01;34mmango[0m                      [01;34mzathura.bak[0m
+[01;34mmpv[0m                        [01;34mzshrc[0m
+[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hl[1m[31ml[0m[39m[1m[31ml[0m[39m[90ms[39m[1m[31ml[1m[31ms[0m[39m[0m[32ml[0m[32ms[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mls[39m[K[?25h
+[0m[01;31mKeyboard-Remapping.tar.gz[0m  [01;34mnewsboat[0m
+Xresources                 [01;34mniri[0m
+alsamixer.rc               [01;34mnvim[0m
+[01;34mbat[0m                        [01;34mparu[0m
+[01;34mcmus[0m                       pulsemixer.cfg
+[01;34meww[0m                        [01;34mrofi[0m
+[01;34mfish[0m                       [01;34mswayidle[0m
+[01;34mfoot[0m                       [01;34mswayimg[0m
+[01;34mfuzzel[0m                     [01;34mswaylock[0m
+[01;34mghostty[0m                    [01;34msystemd[0m
+[01;34mhelix[0m                      [01;34mtealdeer[0m
+[01;34mhypr[0m                       topgrade.toml
+init.vim                   typescript
+[01;34mkeepassxc[0m                  [01;34mvim[0m
+[01;34mkeyboard[0m                   [01;34mwaybar[0m
+[01;34mkitty[0m                      [01;34myazi[0m
+lesskey                    [01;34mzathura[0m
+[01;34mmango[0m                      [01;34mzathura.bak[0m
+[01;34mmpv[0m                        [01;34mzshrc[0m
+[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hl[1m[31ml[0m[39m[1m[31ml[0m[39m[90ms[39m[1m[31ml[1m[31ms[0m[39m[0m[32ml[0m[32ms[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mls[39m[K[?25h
+[0m[01;31mKeyboard-Remapping.tar.gz[0m  [01;34mnewsboat[0m
+Xresources                 [01;34mniri[0m
+alsamixer.rc               [01;34mnvim[0m
+[01;34mbat[0m                        [01;34mparu[0m
+[01;34mcmus[0m                       pulsemixer.cfg
+[01;34meww[0m                        [01;34mrofi[0m
+[01;34mfish[0m                       [01;34mswayidle[0m
+[01;34mfoot[0m                       [01;34mswayimg[0m
+[01;34mfuzzel[0m                     [01;34mswaylock[0m
+[01;34mghostty[0m                    [01;34msystemd[0m
+[01;34mhelix[0m                      [01;34mtealdeer[0m
+[01;34mhypr[0m                       topgrade.toml
+init.vim                   typescript
+[01;34mkeepassxc[0m                  [01;34mvim[0m
+[01;34mkeyboard[0m                   [01;34mwaybar[0m
+[01;34mkitty[0m                      [01;34myazi[0m
+lesskey                    [01;34mzathura[0m
+[01;34mmango[0m                      [01;34mzathura.bak[0m
+[01;34mmpv[0m                        [01;34mzshrc[0m
+[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hc[4mc[24m[4mc[24m[90mlear[39m[4mc[39m[4ml[24m[24m[1m[31mc[24m[1m[31ml[0m[39m[1m[31mc[1m[31ml[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mr[0m[39m[0m[32mc[0m[32ml[0m[32me[0m[32ma[0m[32mr[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mclear[39m[K[?25h
+[H[2J[3J[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hn[32mn[39m[32mn[39m[90mvim nohup.out[39m[13D[32mn[39m[39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [39m [13D[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mn[39m[K[?25h
+]10;?]11;?[c[?1h=[38;2;131;148;150m─────┬────────────────────────────────────────────────[0m[m
+     [38;2;131;148;150m│ [0m[1mSTDIN[0m[m
+[38;2;131;148;150m─────┼────────────────────────────────────────────────[0m[m
+[38;2;131;148;150m   1[0m [38;2;131;148;150m│[0m [32m[38;2;248;248;242m[32mwlp1s0: connected to ANAA AZ 5G[0m[0m[m
+[38;2;131;148;150m   2[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    "Qualcomm QCNFA765"[0m[m
+[38;2;131;148;150m   3[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    wifi (ath11k_pci), E2:D6:38:F7:A4:C0, hw, m[0m[m
+[38;2;131;148;150m    [0m [38;2;131;148;150m│[0m [38;2;248;248;242mtu 1500[0m[m
+[38;2;131;148;150m   4[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    ip4 default, ip6 default[0m[m
+[38;2;131;148;150m   5[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    inet4 192.168.1.46/24[0m[m
+[38;2;131;148;150m   6[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    route4 192.168.1.0/24 metric 300[0m[m
+[38;2;131;148;150m   7[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    route4 default via 192.168.1.1 metric 300[0m[m
+[38;2;131;148;150m   8[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    inet6 2a05:45c2:3153:ea00:23ce:915e:ca2c:9b[0m[m
+[38;2;131;148;150m    [0m [38;2;131;148;150m│[0m [38;2;248;248;242mc2/64[0m[m
+[38;2;131;148;150m   9[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    inet6 fe80::427b:61c:16bd:d866/64[0m[m
+[38;2;131;148;150m  10[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    route6 fe80::/64 metric 1024[0m[m
+[38;2;131;148;150m  11[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    route6 2a05:45c2:3153:ea00::/64 metric 300[0m[m
+[38;2;131;148;150m  12[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    route6 2a05:45c2:3153:ea00::/56 via fe80::6[0m[m
+[38;2;131;148;150m    [0m [38;2;131;148;150m│[0m [38;2;248;248;242m2d2:ddff:fe6c:bb6b metric 300[0m[m
+[38;2;131;148;150m  13[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    route6 default via fe80::62d2:ddff:fe6c:bb6[0m[m
+[38;2;131;148;150m    [0m [38;2;131;148;150m│[0m [38;2;248;248;242mb metric 300[0m[m
+[38;2;131;148;150m  14[0m [38;2;131;148;150m│[0m [m
+[38;2;131;148;150m  15[0m [38;2;131;148;150m│[0m [32;2m[38;2;248;248;242m[32m[2mlo: connected (externally) to lo[0m[0m[m
+[38;2;131;148;150m  16[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    "lo"[0m[m
+[38;2;131;148;150m  17[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    loopback (unknown), 00:00:00:00:00:00, sw, [0m[m
+[38;2;131;148;150m    [0m [38;2;131;148;150m│[0m [38;2;248;248;242mmtu 65536[0m[m
+[38;2;131;148;150m  18[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    inet4 127.0.0.1/8[0m[m
+[38;2;131;148;150m  19[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    inet6 ::1/128[0m[m
+[38;2;131;148;150m  20[0m [38;2;131;148;150m│[0m [m
+[38;2;131;148;150m  21[0m [38;2;131;148;150m│[0m [31m[38;2;248;248;242m[31mp2p-dev-wlp1s0: disconnected[0m[0m[m
+[38;2;131;148;150m  22[0m [38;2;131;148;150m│[0m [38;2;248;248;242m    "p2p-dev-wlp1s0"[0m[m
+[7mlines 1-30[27m[K[K[?1l>[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hc[4mc[24m[4mc[24m[90mlear[39m[4mc[39m[4ml[24m[24m[1m[31mc[24m[1m[31ml[0m[39m[1m[31mc[1m[31ml[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mr[0m[39m[0m[32mc[0m[32ml[0m[32me[0m[32ma[0m[32mr[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mclear[39m[K[?25h
+[H[2J[3J[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hc[4mc[24m[4mc[24m[90mlear[39m[4mc[39m[4ml[24m[24m[1m[31mc[24m[1m[31ml[0m[39m[1m[31mc[1m[31ml[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mr[0m[39m[0m[32mc[0m[32ml[0m[32me[0m[32ma[0m[32mr[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mclear[39m[K[?25h
+[H[2J[3J[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hl[1m[31ml[0m[39m[1m[31ml[0m[39m[90ms[39m[1m[31ml[1m[31ms[0m[39m[0m[32ml[0m[32ms[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mls[39m[K[?25h
+[0m[01;31mKeyboard-Remapping.tar.gz[0m  [01;34mnewsboat[0m
+Xresources                 [01;34mniri[0m
+alsamixer.rc               [01;34mnvim[0m
+[01;34mbat[0m                        [01;34mparu[0m
+[01;34mcmus[0m                       pulsemixer.cfg
+[01;34meww[0m                        [01;34mrofi[0m
+[01;34mfish[0m                       [01;34mswayidle[0m
+[01;34mfoot[0m                       [01;34mswayimg[0m
+[01;34mfuzzel[0m                     [01;34mswaylock[0m
+[01;34mghostty[0m                    [01;34msystemd[0m
+[01;34mhelix[0m                      [01;34mtealdeer[0m
+[01;34mhypr[0m                       topgrade.toml
+init.vim                   typescript
+[01;34mkeepassxc[0m                  [01;34mvim[0m
+[01;34mkeyboard[0m                   [01;34mwaybar[0m
+[01;34mkitty[0m                      [01;34myazi[0m
+lesskey                    [01;34mzathura[0m
+[01;34mmango[0m                      [01;34mzathura.bak[0m
+[01;34mmpv[0m                        [01;34mzshrc[0m
+[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hl[1m[31ml[0m[39m[1m[31ml[0m[39m[90ms[39m[1m[31ml[1m[31ms[0m[39m[0m[32ml[0m[32ms[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mls[39m[K[?25h
+[0m[01;31mKeyboard-Remapping.tar.gz[0m  [01;34mnewsboat[0m
+Xresources                 [01;34mniri[0m
+alsamixer.rc               [01;34mnvim[0m
+[01;34mbat[0m                        [01;34mparu[0m
+[01;34mcmus[0m                       pulsemixer.cfg
+[01;34meww[0m                        [01;34mrofi[0m
+[01;34mfish[0m                       [01;34mswayidle[0m
+[01;34mfoot[0m                       [01;34mswayimg[0m
+[01;34mfuzzel[0m                     [01;34mswaylock[0m
+[01;34mghostty[0m                    [01;34msystemd[0m
+[01;34mhelix[0m                      [01;34mtealdeer[0m
+[01;34mhypr[0m                       topgrade.toml
+init.vim                   typescript
+[01;34mkeepassxc[0m                  [01;34mvim[0m
+[01;34mkeyboard[0m                   [01;34mwaybar[0m
+[01;34mkitty[0m                      [01;34myazi[0m
+lesskey                    [01;34mzathura[0m
+[01;34mmango[0m                      [01;34mzathura.bak[0m
+[01;34mmpv[0m                        [01;34mzshrc[0m
+[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hl[1m[31ml[0m[39m[1m[31ml[0m[39m[90ms[39m[1m[31ml[1m[31ms[0m[39m[0m[32ml[0m[32ms[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mls[39m[K[?25h
+[0m[01;31mKeyboard-Remapping.tar.gz[0m  [01;34mnewsboat[0m
+Xresources                 [01;34mniri[0m
+alsamixer.rc               [01;34mnvim[0m
+[01;34mbat[0m                        [01;34mparu[0m
+[01;34mcmus[0m                       pulsemixer.cfg
+[01;34meww[0m                        [01;34mrofi[0m
+[01;34mfish[0m                       [01;34mswayidle[0m
+[01;34mfoot[0m                       [01;34mswayimg[0m
+[01;34mfuzzel[0m                     [01;34mswaylock[0m
+[01;34mghostty[0m                    [01;34msystemd[0m
+[01;34mhelix[0m                      [01;34mtealdeer[0m
+[01;34mhypr[0m                       topgrade.toml
+init.vim                   typescript
+[01;34mkeepassxc[0m                  [01;34mvim[0m
+[01;34mkeyboard[0m                   [01;34mwaybar[0m
+[01;34mkitty[0m                      [01;34myazi[0m
+lesskey                    [01;34mzathura[0m
+[01;34mmango[0m                      [01;34mzathura.bak[0m
+[01;34mmpv[0m                        [01;34mzshrc[0m
+[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hc[4mc[24m[4mc[24m[90mlear[39m[4mc[39m[4ml[24m[24m[1m[31mc[24m[1m[31ml[0m[39m[1m[31mc[1m[31ml[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mr[0m[39m[0m[32mc[0m[32ml[0m[32me[0m[32ma[0m[32mr[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mclear[39m[K[?25h
+[H[2J[3J[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25hs[32ms[39m[32ms[39m[90mcript[39m[32ms[32mt[39m[39m [39m [39m [39m [1m[31ms[1m[31mt[0m[39m[90meam[39m[1m[31ms[1m[31mt[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mm[0m[39m[0m[32ms[0m[32mt[0m[32me[0m[32ma[0m[32mm[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32msteam[39m[K[?25h
+[0msteam.sh[365440]: Starting SteamRT3 Steam[0m
+[0mCProcessEnvironmentManager is ready, 5 preallocated environment variables.[0m
+[0mRunCommand:  /home/aziz/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/steam-runtime-check-requirements 2>/dev/null >/dev/null[0m
+[0m[0m
+[0mStarting program with command-launcher service.[0m
+[0m[0m
+[0mTo run commands alongside the Steam client, use a command like:[0m
+[0m[0m
+[0msteam-runtime-launch-client \[0m
+[0m	--bus-name=com.steampowered.PressureVessel.LaunchAlongsideSteam \[0m
+[0m	-- \[0m
+[0m	bash[0m
+[0m[0m
+[0mbus_name=com.steampowered.PressureVessel.LaunchAlongsideSteam[0m
+[0m[2026-08-12 17:48:40] Startup - updater built Aug 11 2026 21:58:25[0m
+[0m[2026-08-12 17:48:40] Startup - Steam Client launched with: '/home/aziz/.local/share/Steam/steamrt64/steam' '-srt-logger-opened'[0m
+[0m[2026-08-12 17:48:40] Opted in to client beta 'publicbeta' via beta file[0m
+[0mYou are in the 'publicbeta' client beta.[0m
+[0m08/12 17:48:40 minidumps folder is set to /tmp/dumps[0m
+[0m08/12 17:48:40 Init: Installing breakpad exception handler for appid(steam)/version(1786491548)/tid(365463)[0m
+[0mCProcessEnvironmentManager is ready, 5 preallocated environment variables.[0m
+[0m[2026-08-12 17:48:40] Loading cached metrics from disk (/home/aziz/.local/share/Steam/package/steam_client_metrics.bin)[0m
+[0m[2026-08-12 17:48:40] Using the following download hosts for Public, Realm steamglobal[0m
+[0m[2026-08-12 17:48:40] 1. https://client-update.akamai.steamstatic.com, /, Realm 'steamglobal', weight was 400, source = 'update_hosts_cached.vdf'[0m
+[0m[2026-08-12 17:48:40] 2. https://client-update.fastly.steamstatic.com, /, Realm 'steamglobal', weight was 900, source = 'update_hosts_cached.vdf'[0m
+[0m[2026-08-12 17:48:40] 3. https://client-update.steamstatic.com, /, Realm 'steamglobal', weight was 1, source = 'baked in'[0m
+[0m[2026-08-12 17:48:40] Process started with command-line: '/home/aziz/.local/share/Steam/steamrt64/steam' '-child-update-ui' '-child-update-ui-socket' '9' '-srt-logger-opened'[0m
+[0m08/12 17:48:40 minidumps folder is set to /tmp/dumps[0m
+[0m[2026-08-12 17:48:40] Verifying installation...[0m
+[0m[2026-08-12 17:48:40] Verifying file sizes only[0m
+[0m[2026-08-12 17:48:40] Using update UI: xwin[0m
+[0m08/12 17:48:40 Init: Installing breakpad exception handler for appid(steam)/version(0)/tid(365476)[0m
+[0m[2026-08-12 17:48:40] Create window[0m
+[0m[2026-08-12 17:48:40] Set percent complete: 0[0m
+[0m[2026-08-12 17:48:40] Set percent complete: -1[0m
+[0m[2026-08-12 17:48:40] Set status message: Verifying installation...[0m
+[0m[2026-08-12 17:48:40] Verification complete[0m
+[0mUpdateUI: skip show logo[0m
+[0mUpdating symlink: /home/aziz/.steam/bin32 -> /home/aziz/.local/share/Steam/steamrt32[0m
+[0mUpdating symlink: /home/aziz/.steam/bin64 -> /home/aziz/.local/share/Steam/steamrt64[0m
+[0mUpdating symlink: /home/aziz/.steam/sdk32 -> /home/aziz/.local/share/Steam/linux32[0m
+[0mUpdating symlink: /home/aziz/.steam/sdk64 -> /home/aziz/.local/share/Steam/linux64[0m
+[0mUpdating symlink: /home/aziz/.steam/root -> /home/aziz/.local/share/Steam/[0m
+[0mUpdating symlink: /home/aziz/.steam/steam -> /home/aziz/.local/share/Steam/[0m
+[0msrt-logger: disabled, already open[0m
+[0mReexecToLauncher: opted into beta[0m
+[0mReexecToLauncher: opted into steamrt3 client[0m
+[0mReexecToLauncher: proceeding in current environment[0m
+[0m[2026-08-12 17:48:40] Shutdown[0m
+[0m[2026-08-12 17:48:40] ProcessNextMessage: socket disconnected[0m
+[0m[2026-08-12 17:48:40] No more messages are expected - exiting[0m
+[0mReexecSteamLinux: received re-exec request with code: 67 steamrt: 0[0m
+[0mReexecSteamLinux: re-launching steam in SteamRT runtime[0m
+[0mCProcessEnvironmentManager is ready, 5 preallocated environment variables.[0m
+[0m[2026-08-12 17:48:42] Startup - updater built Aug 11 2026 21:58:25[0m
+[0m[2026-08-12 17:48:42] Startup - Steam Client launched with: '/home/aziz/.local/share/Steam/steamrt64/steam' '-srt-logger-opened'[0m
+[0m[2026-08-12 17:48:42] Opted in to client beta 'publicbeta' via beta file[0m
+[0mYou are in the 'publicbeta' client beta.[0m
+[0m08/12 17:48:42 minidumps folder is set to /tmp/dumps[0m
+[0m08/12 17:48:42 Init: Installing breakpad exception handler for appid(steam)/version(1786491548)/tid(365612)[0m
+[0mCProcessEnvironmentManager is ready, 5 preallocated environment variables.[0m
+[0m[2026-08-12 17:48:42] Loading cached metrics from disk (/home/aziz/.local/share/Steam/package/steam_client_metrics.bin)[0m
+[0m[2026-08-12 17:48:42] Using the following download hosts for Public, Realm steamglobal[0m
+[0m[2026-08-12 17:48:42] 1. https://client-update.akamai.steamstatic.com, /, Realm 'steamglobal', weight was 400, source = 'update_hosts_cached.vdf'[0m
+[0m[2026-08-12 17:48:42] 2. https://client-update.fastly.steamstatic.com, /, Realm 'steamglobal', weight was 900, source = 'update_hosts_cached.vdf'[0m
+[0m[2026-08-12 17:48:42] 3. https://client-update.steamstatic.com, /, Realm 'steamglobal', weight was 1, source = 'baked in'[0m
+[0m[2026-08-12 17:48:42] Verifying installation...[0m
+[0m[2026-08-12 17:48:42] Verifying file sizes only[0m
+[0m[2026-08-12 17:48:42] Process started with command-line: '/home/aziz/.local/share/Steam/steamrt64/steam' '-child-update-ui' '-child-update-ui-socket' '8' '-srt-logger-opened'[0m
+[0m08/12 17:48:42 minidumps folder is set to /tmp/dumps[0m
+[0m[2026-08-12 17:48:42] Using update UI: console[0m
+[0m08/12 17:48:42 Init: Installing breakpad exception handler for appid(steam)/version(0)/tid(365614)[0m
+[0m[2026-08-12 17:48:42] Create window[0m
+[0m[2026-08-12 17:48:42] Set percent complete: 0[0m
+[0m[2026-08-12 17:48:42] Set percent complete: -1[0m
+[0m[2026-08-12 17:48:42] Set status message: Verifying installation...[0m
+[0m[----] Verifying installation...[0m
+[0m[2026-08-12 17:48:42] Verification complete[0m
+[0mUpdateUI: skip show logo[0m
+[0mReexecToLauncher: opted into beta[0m
+[0mReexecToLauncher: opted into steamrt3 client[0m
+[0mReexecToLauncher: proceeding in current environment[0m
+[0m[2026-08-12 17:48:42] Destroy window[0m
+[0m[0m
+[0mSteam logging initialized: directory: /home/aziz/.local/share/Steam/logs[0m
+[0m[0m
+[0m[2026-08-12 17:48:42] ProcessNextMessage: socket disconnected[0m
+[0m[2026-08-12 17:48:42] No more messages are expected - exiting[0m
+[0mXOpenIM() failed, LANG = C.UTF-8[0m
+[0mXOpenIM() failed, LANG = C.UTF-8[0m[0m<6>steam-runtime-launcher-service[365464]: I: Running spawn command lspci[0m
+[0mXRRGetOutputInfo Workaround: initialized with override: 0 real: 0x7f9874a04a10[0m
+[0mXRRGetCrtcInfo Workaround: initialized with override: 0 real: 0x7f9874a03350[0m
+[0m08/12 17:48:42 minidumps folder is set to /tmp/dumps[0m
+[0m08/12 17:48:42 Init: Installing breakpad exception handler for appid(steamsysinfo)/version(1786491548)/tid(365634)[0m
+[0mRunning query: 1 - GpuTopology[0m
+[0mResponse: gpu_topology {[0m
+[0m  gpus {[0m
+[0m    id: 1[0m
+[0m    name: "AMD Radeon Graphics (RADV REMBRANDT)"[0m
+[0m    vram_size_bytes: 5864923136[0m
+[0m    driver_id: k_EGpuDriverId_MesaRadv[0m
+[0m    driver_version_major: 26[0m
+[0m    driver_version_minor: 1[0m
+[0m    driver_version_patch: 6[0m
+[0m    luid: 0[0m
+[0m  }[0m
+[0m  gpus {[0m
+[0m    id: 2[0m
+[0m    name: "llvmpipe (LLVM 22.1.8, 256 bits)"[0m
+[0m    vram_size_bytes: 3221225472[0m
+[0m    driver_id: k_EGpuDriverId_MesaLLVMPipe[0m
+[0m    driver_version_major: 26[0m
+[0m    driver_version_minor: 1[0m
+[0m    driver_version_patch: 6[0m
+[0m    luid: 0[0m
+[0m  }[0m
+[0m  default_gpu_id: 1[0m
+[0m}[0m
+[0m[0m
+[0mExit code: 0[0m
+[0mSaving response to: /tmp/steamlHfGBF - 116 bytes[0m
+[0msteam-runtime-launcher-service[365464]: I: Running spawn command lspci[0m
+[0m08/12 17:48:43 minidumps folder is set to /tmp/dumps[0m
+[0m[0812/174843.078204:ERROR:context.cc(107)] The browser_subprocess_path directory (./steamwebhelper) is not an absolute path. Defaulting to empty.[0m
+[0m[0812/174843.078868:WARNING:crash_reporting.cc(271)] Failed to set crash key: UserID with value: 0[0m
+[0m[0812/174843.078883:WARNING:crash_reporting.cc(271)] Failed to set crash key: BuildID with value: 1786491548[0m
+[0m[0812/174843.078885:WARNING:crash_reporting.cc(271)] Failed to set crash key: SteamUniverse with value: Public[0m
+[0m[0812/174843.078888:WARNING:crash_reporting.cc(271)] Failed to set crash key: Vendor with value: Valve[0m
+[0m[0812/174843.078890:WARNING:crash_reporting.cc(271)] Failed to set crash key: Platform with value: Linux[0m
+[0m[0812/174843.112498:WARNING:crash_reporting.cc(271)] Failed to set crash key: UserID with value: 0[0m
+[0m[0812/174843.112500:WARNING:crash_reporting.cc(271)] Failed to set crash key: UserID with value: 0[0m
+[0m[0812/174843.112560:WARNING:crash_reporting.cc(271)] Failed to set crash key: BuildID with value: 1786491548[0m
+[0m[0812/174843.112560:WARNING:crash_reporting.cc(271)] Failed to set crash key: BuildID with value: 1786491548[0m
+[0m[0812/174843.112562:WARNING:crash_reporting.cc(271)] Failed to set crash key: SteamUniverse with value: Public[0m
+[0m[0812/174843.112562:WARNING:crash_reporting.cc(271)] Failed to set crash key: SteamUniverse with value: Public[0m
+[0m[0812/174843.112564:WARNING:crash_reporting.cc(271)] Failed to set crash key: Vendor with value: Valve[0m
+[0m[0812/174843.112564:WARNING:crash_reporting.cc(271)] Failed to set crash key: Vendor with value: Valve[0m
+[0m[0812/174843.112566:WARNING:crash_reporting.cc(271)] Failed to set crash key: Platform with value: Linux[0m
+[0m[0812/174843.112566:WARNING:crash_reporting.cc(271)] Failed to set crash key: Platform with value: Linux[0m
+[0m../webhelper/html_chrome.cpp (624) : CefCrashReportingEnabled()[0m
+[0m08/12 17:48:43 Init: Installing breakpad exception handler for appid(cefwebhelper)/version(1786491548)/tid(365654)[0m
+[0m[0812/174843.563342:WARNING:crash_reporting.cc(271)] Failed to set crash key: UserID with value: 0[0m
+[0m[0812/174843.563409:WARNING:crash_reporting.cc(271)] Failed to set crash key: BuildID with value: 1786491548[0m
+[0m[0812/174843.563412:WARNING:crash_reporting.cc(271)] Failed to set crash key: SteamUniverse with value: Public[0m
+[0m[0812/174843.563414:WARNING:crash_reporting.cc(271)] Failed to set crash key: Vendor with value: Valve[0m
+[0m[0812/174843.563416:WARNING:crash_reporting.cc(271)] Failed to set crash key: Platform with value: Linux[0m
+[0massert_20260812174843_4.dmp[365759]: Uploading dump (out-of-process)[0m
+[0m/tmp/dumps/assert_20260812174843_4.dmp[0m
+[0m[365654:365654:0812/174845.388468:ERROR:atom_cache.cc(229)] Add STEAM_GAME to kAtomsToCache[0m
+[0massert_20260812174843_4.dmp[365759]: Finished uploading minidump (out-of-process): success = yes[0m
+[0massert_20260812174843_4.dmp[365759]: response: Discarded=1[0m
+[0massert_20260812174843_4.dmp[365759]: file ''/tmp/dumps/assert_20260812174843_4.dmp'', upload yes: ''Discarded=1''[0m
+[0msteam-runtime-launcher-service[365464]: I: Running spawn command /bin/sh[0m
+[0mDesktop state changed: desktop: { pos:    0,   0 size: 5040,2160 } primary: { pos: 1200,   0 size: 3840,2160 }[0m
+[0mCaching cursor image for , size 30x30, serial 2, cache size = 0[0m
+[0msteam-runtime-launcher-service[365464]: I: Running spawn command lsb_release[0m
+[0msteam-runtime-launcher-service[365464]: I: Running spawn command /home/aziz/.local/share/Steam/bin/hardwareupdater/hardwareupdater.x86_64[0m
+[0msteam-runtime-launcher-service[365464]: I: Running spawn command lspci[0m
+[0msteam-runtime-launcher-service[365464]: I: Running spawn command lsb_release[0m
+[0mProtonFixes[366231] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mProton: Upgrading prefix from GE-Proton11-3 to CachyOS-11.0-100 (/home/aziz/.local/share/Steam/steamapps/compatdata/0/)[0m
+[0mProton: Prefix has an invalid version?! You may want to back up user files and delete this prefix.[0m
+[0mProtonFixes[366231] INFO: Setting up FSR4 version default.[0m
+[0mreaping pid: 365613 -- sh[0m
+[0mProtonFixes[366231] INFO: Automatic FSR4 upgrade enabled.[0m
+[0mProtonFixes[366231] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mntsync: up and running.[0m
+[0m[365679:365679:0812/174855.003416:ERROR:gl_surface_presentation_helper.cc(260)] GetVSyncParametersIfAvailable() failed for 1 times![0m
+[0mFossilize INFO: Overriding serialization path: "/home/aziz/.local/share/Steam/shader_cache_temp_dir_d3d11_64/fozpipelinesv6/steamapprun_pipeline_cache".[0m
+[0msteam-runtime-launcher-service[365464]: I: Running spawn command /bin/sh[0m
+[0mProtonFixes[366807] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mProtonFixes[366807] INFO: Setting up FSR4 version default.[0m
+[0mProtonFixes[366807] INFO: Automatic FSR4 upgrade enabled.[0m
+[0mProtonFixes[366807] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mntsync: up and running.[0m
+[0mFossilize INFO: Overriding serialization path: "/home/aziz/.local/share/Steam/shader_cache_temp_dir_d3d12_64/fozpipelinesv6/steamapprun_pipeline_cache".[0m
+[0msteam-runtime-launcher-service[365464]: I: Running spawn command /bin/sh[0m
+[0mProtonFixes[367085] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mProton: Upgrading prefix from CachyOS-11.0-100 to GE-Proton11-5 (/home/aziz/.local/share/Steam/steamapps/compatdata/0/)[0m
+[0mProton: Prefix has an invalid version?! You may want to back up user files and delete this prefix.[0m
+[0mProtonFixes[367085] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mntsync: up and running.[0m
+[0m[365679:365679:0812/174917.679342:ERROR:gl_surface_presentation_helper.cc(260)] GetVSyncParametersIfAvailable() failed for 2 times![0m
+[0m[365679:365679:0812/174917.698831:ERROR:gl_surface_presentation_helper.cc(260)] GetVSyncParametersIfAvailable() failed for 3 times![0m
+^L  [0mFossilize INFO: Overriding serialization path: "/home/aziz/.local/share/Steam/shader_cache_temp_dir_d3d11_64/fozpipelinesv6/steamapprun_pipeline_cache".[0m
+[0msteam-runtime-launcher-service[365464]: I: Running spawn command /bin/sh[0m
+^C
+[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[31m❯[0m[31m[49m[31m[0m[31m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[17C[0m[49m[38;5;226mSIGINT(2)[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[33m 45s[0m[33m[49m[33m[0m[33m[49m[33m[0m[33m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[31m❯[0m[31m[49m[31m[0m[31m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[17C[0m[49m[38;5;226mSIGINT(2)[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[33m 45s[0m[33m[49m[33m[0m[33m[49m[33m[0m[33m[49m[39m[30D[?25hc[4mc[24m[4mc[24m[90mlear[39m[4mc[39m[4ml[24m[24m[1m[31mc[24m[1m[31ml[0m[39m[0m[1;31msteam-runtime-launch-client[367473]: E: Unable to connect to any of the specified bus names (is steam-runtime-launcher-service running?)[0m
+[1m[31mc[1m[31ml[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mr[0m[39m[0m[32mc[0m[32ml[0m[32me[0m[32ma[0m[32mr[39m[0m[1;31msteam-runtime-launch-client[367484]: E: Unable to connect to any of the specified bus names (is steam-runtime-launcher-service running?)[0m
+[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[31m❯[0m[31m[49m[39m[27m[24m [32mclear[39m[K[?25h
+[H[2J[3J[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004hs[32ms[39m[32ms[39m[90mteam[39m[32ms[32mt[39m[1m[31ms[1m[31mt[0m[39m[1m[31ms[1m[31mt[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mm[0m[39m[0m[32ms[0m[32mt[0m[32me[0m[32ma[0m[32mm[39m[32mm[32m [39m[32mm[39m[39m [90msteam://rungameid/813780[39m[K[24D[39m&[K[23C[0m[49m[39m[23D[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32msteam[39m &[K[?25h
+[1] 367549
+[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25h[0msteam.sh[367549]: Starting SteamRT3 Steam[0m
+[0mCProcessEnvironmentManager is ready, 5 preallocated environment variables.[0m
+[0mRunCommand:  /home/aziz/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/steam-runtime-check-requirements 2>/dev/null >/dev/null[0m
+[0m[0m
+[0mStarting program with command-launcher service.[0m
+[0m[0m
+[0mTo run commands alongside the Steam client, use a command like:[0m
+[0m[0m
+[0msteam-runtime-launch-client \[0m
+[0m	--bus-name=com.steampowered.PressureVessel.LaunchAlongsideSteam \[0m
+[0m	-- \[0m
+[0m	bash[0m
+[0m[0m
+[0mbus_name=com.steampowered.PressureVessel.LaunchAlongsideSteam[0m
+[0m[2026-08-12 17:49:29] Startup - updater built Aug 11 2026 21:58:25[0m
+[0m[2026-08-12 17:49:29] Startup - Steam Client launched with: '/home/aziz/.local/share/Steam/steamrt64/steam' '-srt-logger-opened'[0m
+[0m[2026-08-12 17:49:29] Opted in to client beta 'publicbeta' via beta file[0m
+[0mYou are in the 'publicbeta' client beta.[0m
+[0m08/12 17:49:29 minidumps folder is set to /tmp/dumps[0m
+[0m08/12 17:49:29 Init: Installing breakpad exception handler for appid(steam)/version(1786491548)/tid(367573)[0m
+[0mLooks like steam didn't shutdown cleanly, scheduling immediate update check[0m
+[0mCProcessEnvironmentManager is ready, 5 preallocated environment variables.[0m
+[0m[2026-08-12 17:49:29] Loading cached metrics from disk (/home/aziz/.local/share/Steam/package/steam_client_metrics.bin)[0m
+[0m[2026-08-12 17:49:29] Using the following download hosts for Public, Realm steamglobal[0m
+[0m[2026-08-12 17:49:29] 1. https://client-update.fastly.steamstatic.com, /, Realm 'steamglobal', weight was 900, source = 'update_hosts_cached.vdf'[0m
+[0m[2026-08-12 17:49:29] 2. https://client-update.akamai.steamstatic.com, /, Realm 'steamglobal', weight was 400, source = 'update_hosts_cached.vdf'[0m
+[0m[2026-08-12 17:49:29] 3. https://client-update.steamstatic.com, /, Realm 'steamglobal', weight was 1, source = 'baked in'[0m
+[0m[2026-08-12 17:49:29] Checking for update on startup[0m
+[0m[2026-08-12 17:49:29] Checking for available updates...[0m
+[0m[2026-08-12 17:49:29] Downloading manifest: https://client-update.fastly.steamstatic.com/steam_client_publicbeta_ubuntu12[0m
+[0m[2026-08-12 17:49:29] Manifest download: send request[0m
+[0m[2026-08-12 17:49:29] Process started with command-line: '/home/aziz/.local/share/Steam/steamrt64/steam' '-child-update-ui' '-child-update-ui-socket' '9' '-srt-logger-opened'[0m
+[0m08/12 17:49:29 minidumps folder is set to /tmp/dumps[0m
+[0m[2026-08-12 17:49:29] Using update UI: xwin[0m
+[0m08/12 17:49:29 Init: Installing breakpad exception handler for appid(steam)/version(0)/tid(367586)[0m
+[0m[2026-08-12 17:49:29] Create window[0m
+[0m[2026-08-12 17:49:29] Set percent complete: 0[0m
+[0m[2026-08-12 17:49:29] Set status message: Checking for available updates...[0m
+[0m[2026-08-12 17:49:29] Set percent complete: -1[0m
+[0m[2026-08-12 17:49:29] Manifest download: waiting for download to finish[0m
+[0m[2026-08-12 17:49:29] Manifest download: finished[0m
+[0m[2026-08-12 17:49:29] Download skipped: /steam_client_publicbeta_ubuntu12 version 1786491548, installed version 1786491548, existing pending version 0[0m
+[0m[2026-08-12 17:49:29] Nothing to do[0m
+[0m[2026-08-12 17:49:29] Verifying installation...[0m
+[0m[2026-08-12 17:49:29] Verifying all executable checksums[0m
+[0m[2026-08-12 17:49:29] Set percent complete: -1[0m
+[0m[2026-08-12 17:49:29] Set status message: Verifying installation...[0m
+c[4mc[24m[4mc[24m[90mlear[39m[4mc[39m[4ml[24m[24m[1m[31mc[24m[1m[31ml[0m[39m[1m[31mc[1m[31ml[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mr[0m[39m[0m[32mc[0m[32ml[0m[32me[0m[32ma[0m[32mr[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mclear[39m[K[?25h
+[H[2J[3J[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[0m[2026-08-12 17:49:31] Show window[0m
+[0m[2026-08-12 17:49:31] Verification complete[0m
+[0mUpdateUI: skip show logo[0m
+[0mUpdating symlink: /home/aziz/.steam/bin32 -> /home/aziz/.local/share/Steam/steamrt32[0m
+[0mUpdating symlink: /home/aziz/.steam/bin64 -> /home/aziz/.local/share/Steam/steamrt64[0m
+[0mUpdating symlink: /home/aziz/.steam/sdk32 -> /home/aziz/.local/share/Steam/linux32[0m
+[0mUpdating symlink: /home/aziz/.steam/sdk64 -> /home/aziz/.local/share/Steam/linux64[0m
+[0mUpdating symlink: /home/aziz/.steam/root -> /home/aziz/.local/share/Steam/[0m
+[0mUpdating symlink: /home/aziz/.steam/steam -> /home/aziz/.local/share/Steam/[0m
+[0msrt-logger: disabled, already open[0m
+[0mReexecToLauncher: opted into beta[0m
+[0mReexecToLauncher: opted into steamrt3 client[0m
+[0mReexecToLauncher: proceeding in current environment[0m
+[0m[2026-08-12 17:49:31] Shutdown[0m
+[0m[2026-08-12 17:49:31] ProcessNextMessage: socket disconnected[0m
+[0m[2026-08-12 17:49:31] No more messages are expected - exiting[0m
+[0mReexecSteamLinux: received re-exec request with code: 67 steamrt: 0[0m
+[0mReexecSteamLinux: re-launching steam in SteamRT runtime[0m
+c[4mc[24m[4mc[24m[90mlear[39m[4mc[39m[4ml[24m[24m[1m[31mc[24m[1m[31ml[0m[39m[1m[31mc[1m[31ml[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mr[0m[39m[0m[32mc[0m[32ml[0m[32me[0m[32ma[0m[32mr[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mclear[39m[K[?25h
+[H[2J[3J[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25h[0mCProcessEnvironmentManager is ready, 5 preallocated environment variables.[0m
+[0m[2026-08-12 17:49:32] Startup - updater built Aug 11 2026 21:58:25[0m
+[0m[2026-08-12 17:49:32] Startup - Steam Client launched with: '/home/aziz/.local/share/Steam/steamrt64/steam' '-srt-logger-opened'[0m
+[0m[2026-08-12 17:49:32] Opted in to client beta 'publicbeta' via beta file[0m
+[0mYou are in the 'publicbeta' client beta.[0m
+[0m08/12 17:49:32 minidumps folder is set to /tmp/dumps[0m
+[0m08/12 17:49:32 Init: Installing breakpad exception handler for appid(steam)/version(1786491548)/tid(367751)[0m
+[0mCProcessEnvironmentManager is ready, 5 preallocated environment variables.[0m
+[0m[2026-08-12 17:49:32] Loading cached metrics from disk (/home/aziz/.local/share/Steam/package/steam_client_metrics.bin)[0m
+[0m[2026-08-12 17:49:32] Using the following download hosts for Public, Realm steamglobal[0m
+[0m[2026-08-12 17:49:32] 1. https://client-update.fastly.steamstatic.com, /, Realm 'steamglobal', weight was 900, source = 'update_hosts_cached.vdf'[0m
+[0m[2026-08-12 17:49:32] 2. https://client-update.akamai.steamstatic.com, /, Realm 'steamglobal', weight was 400, source = 'update_hosts_cached.vdf'[0m
+[0m[2026-08-12 17:49:32] 3. https://client-update.steamstatic.com, /, Realm 'steamglobal', weight was 1, source = 'baked in'[0m
+[0m[2026-08-12 17:49:32] Verifying installation...[0m
+[0m[2026-08-12 17:49:32] Verifying file sizes only[0m
+[0m[2026-08-12 17:49:32] Process started with command-line: '/home/aziz/.local/share/Steam/steamrt64/steam' '-child-update-ui' '-child-update-ui-socket' '8' '-srt-logger-opened'[0m
+[0m08/12 17:49:32 minidumps folder is set to /tmp/dumps[0m
+[0m[2026-08-12 17:49:32] Using update UI: console[0m
+[0m08/12 17:49:32 Init: Installing breakpad exception handler for appid(steam)/version(0)/tid(367753)[0m
+[0m[2026-08-12 17:49:32] Create window[0m
+[0m[2026-08-12 17:49:32] Set percent complete: 0[0m
+[0m[2026-08-12 17:49:32] Set percent complete: -1[0m
+[0m[2026-08-12 17:49:32] Set status message: Verifying installation...[0m
+[0m[----] Verifying installation...[0m
+[0m[2026-08-12 17:49:32] Verification complete[0m
+[0mUpdateUI: skip show logo[0m
+[0mReexecToLauncher: opted into beta[0m
+[0mReexecToLauncher: opted into steamrt3 client[0m
+[0mReexecToLauncher: proceeding in current environment[0m
+[0m[2026-08-12 17:49:32] Destroy window[0m
+[0m[0m
+[0mSteam logging initialized: directory: /home/aziz/.local/share/Steam/logs[0m
+[0m[0m
+[0m[2026-08-12 17:49:32] ProcessNextMessage: socket disconnected[0m
+[0m[2026-08-12 17:49:32] No more messages are expected - exiting[0m
+[0mXOpenIM() failed, LANG = C.UTF-8[0m
+[0mXOpenIM() failed, LANG = C.UTF-8[0m[0m<6>steam-runtime-launcher-service[367574]: I: Running spawn command lspci[0m
+[0mXRRGetOutputInfo Workaround: initialized with override: 0 real: 0x7f12c4c04a10[0m
+[0mXRRGetCrtcInfo Workaround: initialized with override: 0 real: 0x7f12c4c03350[0m
+[0m08/12 17:49:33 minidumps folder is set to /tmp/dumps[0m
+[0m08/12 17:49:33 Init: Installing breakpad exception handler for appid(steamsysinfo)/version(1786491548)/tid(367793)[0m
+[0mRunning query: 1 - GpuTopology[0m
+[0mResponse: gpu_topology {[0m
+[0m  gpus {[0m
+[0m    id: 1[0m
+[0m    name: "AMD Radeon Graphics (RADV REMBRANDT)"[0m
+[0m    vram_size_bytes: 5864923136[0m
+[0m    driver_id: k_EGpuDriverId_MesaRadv[0m
+[0m    driver_version_major: 26[0m
+[0m    driver_version_minor: 1[0m
+[0m    driver_version_patch: 6[0m
+[0m    luid: 0[0m
+[0m  }[0m
+[0m  gpus {[0m
+[0m    id: 2[0m
+[0m    name: "llvmpipe (LLVM 22.1.8, 256 bits)"[0m
+[0m    vram_size_bytes: 3221225472[0m
+[0m    driver_id: k_EGpuDriverId_MesaLLVMPipe[0m
+[0m    driver_version_major: 26[0m
+[0m    driver_version_minor: 1[0m
+[0m    driver_version_patch: 6[0m
+[0m    luid: 0[0m
+[0m  }[0m
+[0m  default_gpu_id: 1[0m
+[0m}[0m
+[0m[0m
+[0mExit code: 0[0m
+[0mSaving response to: /tmp/steamGNCLoM - 116 bytes[0m
+[0msteam-runtime-launcher-service[367574]: I: Running spawn command lspci[0m
+[0m08/12 17:49:33 minidumps folder is set to /tmp/dumps[0m
+[0m[0812/174933.350495:ERROR:context.cc(107)] The browser_subprocess_path directory (./steamwebhelper) is not an absolute path. Defaulting to empty.[0m
+[0m[0812/174933.351155:WARNING:crash_reporting.cc(271)] Failed to set crash key: UserID with value: 0[0m
+[0m[0812/174933.351170:WARNING:crash_reporting.cc(271)] Failed to set crash key: BuildID with value: 1786491548[0m
+[0m[0812/174933.351172:WARNING:crash_reporting.cc(271)] Failed to set crash key: SteamUniverse with value: Public[0m
+[0m[0812/174933.351181:WARNING:crash_reporting.cc(271)] Failed to set crash key: Vendor with value: Valve[0m
+[0m[0812/174933.351183:WARNING:crash_reporting.cc(271)] Failed to set crash key: Platform with value: Linux[0m
+[0m[0812/174933.387089:WARNING:crash_reporting.cc(271)] Failed to set crash key: UserID with value: 0[0m
+[0m[0812/174933.387089:WARNING:crash_reporting.cc(271)] Failed to set crash key: UserID with value: 0[0m
+[0m[0812/174933.387153:WARNING:crash_reporting.cc(271)] Failed to set crash key: BuildID with value: 1786491548[0m
+[0m[0812/174933.387154:WARNING:crash_reporting.cc(271)] Failed to set crash key: BuildID with value: 1786491548[0m
+[0m[0812/174933.387155:WARNING:crash_reporting.cc(271)] Failed to set crash key: SteamUniverse with value: Public[0m
+[0m[0812/174933.387157:WARNING:crash_reporting.cc(271)] Failed to set crash key: SteamUniverse with value: Public[0m
+[0m[0812/174933.387157:WARNING:crash_reporting.cc(271)] Failed to set crash key: Vendor with value: Valve[0m
+[0m[0812/174933.387158:WARNING:crash_reporting.cc(271)] Failed to set crash key: Vendor with value: Valve[0m
+[0m[0812/174933.387159:WARNING:crash_reporting.cc(271)] Failed to set crash key: Platform with value: Linux[0m
+[0m[0812/174933.387160:WARNING:crash_reporting.cc(271)] Failed to set crash key: Platform with value: Linux[0m
+c[4mc[24m[4mc[24m[90mlear[39m[4mc[39m[4ml[24m[24m[1m[31mc[24m[1m[31ml[0m[39m[1m[31mc[1m[31ml[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mr[0m[39m[0m[32mc[0m[32ml[0m[32me[0m[32ma[0m[32mr[39m[0m../webhelper/html_chrome.cpp (624) : CefCrashReportingEnabled()[0m
+[0m08/12 17:49:33 Init: Installing breakpad exception handler for appid(cefwebhelper)/version(1786491548)/tid(367816)[0m
+[0m[0812/174933.856427:WARNING:crash_reporting.cc(271)] Failed to set crash key: UserID with value: 0[0m
+[0m[0812/174933.856491:WARNING:crash_reporting.cc(271)] Failed to set crash key: BuildID with value: 1786491548[0m
+[0m[0812/174933.856494:WARNING:crash_reporting.cc(271)] Failed to set crash key: SteamUniverse with value: Public[0m
+[0m[0812/174933.856496:WARNING:crash_reporting.cc(271)] Failed to set crash key: Vendor with value: Valve[0m
+[0m[0812/174933.856498:WARNING:crash_reporting.cc(271)] Failed to set crash key: Platform with value: Linux[0m
+[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mclear[39m[K[?25h
+[H[2J[3J[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25h[0massert_20260812174933_4.dmp[367926]: Uploading dump (out-of-process)[0m
+[0m/tmp/dumps/assert_20260812174933_4.dmp[0m
+c[4mc[24m[4mc[24m[90mlear[39m[4mc[39m[4ml[24m[24m[1m[31mc[24m[1m[31ml[0m[39m[1m[31mc[1m[31ml[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mr[0m[39m[0m[32mc[0m[32ml[0m[32me[0m[32ma[0m[32mr[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mclear[39m[K[?25h
+[H[2J[3J[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25h[0m[367816:367816:0812/174935.674320:ERROR:atom_cache.cc(229)] Add STEAM_GAME to kAtomsToCache[0m
+[0massert_20260812174933_4.dmp[367926]: Finished uploading minidump (out-of-process): success = yes[0m
+[0massert_20260812174933_4.dmp[367926]: response: Discarded=1[0m
+[0massert_20260812174933_4.dmp[367926]: file ''/tmp/dumps/assert_20260812174933_4.dmp'', upload yes: ''Discarded=1''[0m
+c[4mc[24m[4mc[24m[90mlear[39m[4mc[39m[4ml[24m[24m[1m[31mc[24m[1m[31ml[0m[39m[1m[31mc[1m[31ml[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[1m[31ma[1m[31mr[0m[39m[0m[32mc[0m[32ml[0m[32me[0m[32ma[0m[32mr[39m[?25l[?2004l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [32mclear[39m[K[?25h
+[H[2J[3J[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?2004h[0msteam-runtime-launcher-service[367574]: I: Running spawn command /bin/sh[0m
+[0mDesktop state changed: desktop: { pos:    0,   0 size: 5040,2160 } primary: { pos: 1200,   0 size: 3840,2160 }[0m
+[0mCaching cursor image for , size 30x30, serial 2, cache size = 0[0m
+[0msteam-runtime-launcher-service[367574]: I: Running spawn command lsb_release[0m
+[0msteam-runtime-launcher-service[367574]: I: Running spawn command lspci[0m
+[0msteam-runtime-launcher-service[367574]: I: Running spawn command lsb_release[0m
+[0msteam-runtime-launcher-service[367574]: I: Running spawn command /home/aziz/.local/share/Steam/bin/hardwareupdater/hardwareupdater.x86_64[0m
+[0mProtonFixes[368394] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mProton: Upgrading prefix from GE-Proton11-5 to CachyOS-11.0-100 (/home/aziz/.local/share/Steam/steamapps/compatdata/0/)[0m
+[0mProton: Prefix has an invalid version?! You may want to back up user files and delete this prefix.[0m
+[0mProtonFixes[368394] INFO: Setting up FSR4 version default.[0m
+[H[2J[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25h[0mProtonFixes[368394] INFO: Automatic FSR4 upgrade enabled.[0m
+[0mProtonFixes[368394] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mntsync: up and running.[0m
+[H[2J[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25h[0mreaping pid: 367752 -- sh[0m
+[0m[367841:367841:0812/174944.743527:ERROR:gl_surface_presentation_helper.cc(260)] GetVSyncParametersIfAvailable() failed for 1 times![0m
+[0m[367841:367841:0812/174944.750810:ERROR:gl_surface_presentation_helper.cc(260)] GetVSyncParametersIfAvailable() failed for 2 times![0m
+[H[2J[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[35m❯[0m[35m[49m[35m[0m[35m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[30C[0m[49m[39m[30D[?25h[0msteam-runtime-launcher-service[367574]: I: Running spawn command /bin/sh[0m
+[0mntsync: up and running.[0m
+[0mFossilize INFO: Overriding serialization path: "/home/aziz/.local/share/Steam/shader_cache_temp_dir_d3d11_64/fozpipelinesv6/steamapprun_pipeline_cache".[0m
+[0msteam-runtime-launcher-service[367574]: I: Running spawn command /bin/sh[0m
+[0mProtonFixes[369273] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mProtonFixes[369273] INFO: Setting up FSR4 version default.[0m
+[0mProtonFixes[369273] INFO: Automatic FSR4 upgrade enabled.[0m
+[0mProtonFixes[369273] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mntsync: up and running.[0m
+[0mchdir "/home/aziz/.local/share/Steam/steamapps/common/AoE2DE"[0m
+[0mERROR: ld.so: object '/home/aziz/.local/share/Steam/steamrt32/gameoverlayrenderer.so' from LD_PRELOAD cannot be preloaded (wrong ELF class: ELFCLASS32): ignored.[0m
+[0msteam-runtime-launcher-service[367574]: I: Running spawn command /home/aziz/.local/share/Steam/steamrt64/pv-runtime/steam-runtime-steamrt/bin/steam-runtime-supervisor[0m
+[0mERROR: ld.so: object '/home/aziz/.local/share/Steam/steamrt32/gameoverlayrenderer.so' from LD_PRELOAD cannot be preloaded (wrong ELF class: ELFCLASS32): ignored.[0m
+[0mGame Recording - would start recording game 813780, but recording for this game is disabled[0m
+[0mAdding process 369336 for gameID 813780[0m
+[0mERROR: ld.so: object '/home/aziz/.local/share/Steam/steamrt32/gameoverlayrenderer.so' from LD_PRELOAD cannot be preloaded (wrong ELF class: ELFCLASS32): ignored.[0m
+[0mERROR: ld.so: object '/home/aziz/.local/share/Steam/steamrt32/gameoverlayrenderer.so' from LD_PRELOAD cannot be preloaded (wrong ELF class: ELFCLASS32): ignored.[0m
+[0mERROR: ld.so: object '/home/aziz/.local/share/Steam/steamrt32/gameoverlayrenderer.so' from LD_PRELOAD cannot be preloaded (wrong ELF class: ELFCLASS32): ignored.[0m
+[0mAdding process 369340 for gameID 813780[0m
+[0mERROR: ld.so: object 'libgamemodeauto.so.0' from LD_PRELOAD cannot be preloaded (cannot open shared object file): ignored.[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mconsole:[0m gamescope version  (gcc 16.1.1)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Loading scripts from: '/usr/share/gamescope/scripts'[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Loading scripts from: '/usr/share/gamescope/scripts/00-gamescope'[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Loading scripts from: '/usr/share/gamescope/scripts/00-gamescope/common'[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Running script file '/usr/share/gamescope/scripts/00-gamescope/common/inspect.lua' (id: 0)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Running script file '/usr/share/gamescope/scripts/00-gamescope/common/modegen.lua' (id: 1)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Running script file '/usr/share/gamescope/scripts/00-gamescope/common/util.lua' (id: 2)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Loading scripts from: '/usr/share/gamescope/scripts/00-gamescope/displays'[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Running script file '/usr/share/gamescope/scripts/00-gamescope/displays/asus.rogally.lcd.lua' (id: 3)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Running script file '/usr/share/gamescope/scripts/00-gamescope/displays/deckhd.steamdeck.deckhd-lcd.lua' (id: 4)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Running script file '/usr/share/gamescope/scripts/00-gamescope/displays/gpd.win4.lcd.lua' (id: 5)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Running script file '/usr/share/gamescope/scripts/00-gamescope/displays/lenovo.legiongo.lcd.lua' (id: 6)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Running script file '/usr/share/gamescope/scripts/00-gamescope/displays/lenovo.legiongos.lcd.lua' (id: 7)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Running script file '/usr/share/gamescope/scripts/00-gamescope/displays/onexplayer.f1.oled.lua' (id: 8)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Running script file '/usr/share/gamescope/scripts/00-gamescope/displays/valve.steamdeck.lcd.lua' (id: 9)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Running script file '/usr/share/gamescope/scripts/00-gamescope/displays/valve.steamdeck.oled.lua' (id: 10)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Running script file '/usr/share/gamescope/scripts/00-gamescope/displays/zotac.zone.oled.lua' (id: 11)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Loading scripts from: '/etc/gamescope/scripts'[0m
+[0m[gamescope] [[0;33mWarn[0m]  [0;37mscriptmgr:[0m Directory '/etc/gamescope/scripts' does not exist[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mscriptmgr:[0m Loading scripts from: '/home/aziz/.config/gamescope/scripts'[0m
+[0m[gamescope] [[0;33mWarn[0m]  [0;37mscriptmgr:[0m Directory '/home/aziz/.config/gamescope/scripts' does not exist[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m selecting physical device 'AMD Radeon Graphics (RADV REMBRANDT)': queue family 1 (general queue family 0)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m physical device supports DRM format modifiers[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [backend/headless/backend.c:60] Creating headless backend[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m supported DRM formats for sampling usage:[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   AR24 (0x34325241)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   XR24 (0x34325258)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   AB24 (0x34324241)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   XB24 (0x34324258)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   RG16 (0x36314752)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   NV12 (0x3231564E)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   AB4H (0x48344241)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   XB4H (0x48344258)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   AB48 (0x38344241)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   XB48 (0x38344258)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   AB30 (0x30334241)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   XB30 (0x30334258)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   AR30 (0x30335241)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m   XR30 (0x30335258)[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m Creating Gamescope nested swapchain with format 64 and colorspace 0[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m Using explicit sync when available[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m Running compositor on wayland display 'gamescope-0'[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [backend/headless/backend.c:17] Starting headless backend[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m Successfully initialized libei for input emulation![0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [xwayland/server.c:107] Starting Xwayland on :1[0m
+[0mThe XKEYBOARD keymap compiler (xkbcomp) reports:[0m
+[0m> Warning:          Multiple symbols for level 1/group 1 on key <FK23>[0m
+[0m>                   Using F23, ignoring XF86TouchpadOff[0m
+[0m> Warning:          [0m[0mSymbol map for key <FK23> redefined[0m
+[0m>                   Using last definition for conflicting fields[0m
+[0m> Warning:          Symbol map for key <FK24> redefined[0m
+[0m>                   Using last definition for conflicting fields[0m
+[0mErrors from xkbcomp are not fatal to the X server[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mpipewire:[0m stream state changed: connecting[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mpipewire:[0m stream state changed: paused[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mpipewire:[0m stream available on node ID: 190[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvblank:[0m Using timerfd.[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mvulkan:[0m Creating Gamescope nested swapchain with format 64 and colorspace 0[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0m[1;35mpressure-vessel-wrap[369407]: W: Extra environment variable WAYLAND_DISPLAY set during container setup but not in known_vars; check logic[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mntsync: up and running.[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mFossilize INFO: Overriding serialization path: "/home/aziz/.local/share/Steam/shader_cache_temp_dir_d3d12_64/fozpipelinesv6/steamapprun_pipeline_cache".[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0msteam-runtime-launcher-service[367574]: I: Running spawn command /bin/sh[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mThe XKEYBOARD keymap compiler (xkbcomp) reports:[0m
+[0m> Warning:          Unsupported maximum keycode 709, clipping.[0m
+[0m>                   X11 cannot support keycodes above 255.[0m
+[0m> Warning:          Virtual modifier Hyper multiply defined[0m
+[0m>                   Using 0, ignoring 0[0m
+[0m> Warning:          [0m[0mVirtual modifier ScrollLock multiply defined[0m
+[0m>                   Using 0, ignoring 0[0m
+[0mErrors from xkbcomp are not fatal to the X server[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mProtonFixes[369959] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mProton: Upgrading prefix from CachyOS-11.0-100 to GE-Proton11-5 (/home/aziz/.local/share/Steam/steamapps/compatdata/0/)[0m
+[0mProton: Prefix has an invalid version?! You may want to back up user files and delete this prefix.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mProtonFixes[369959] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mntsync: up and running.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0mATTENTION: default value of option vk_xwayland_wait_ready overridden by environment.[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[Gamescope WSI] Forcing on VK_EXT_swapchain_maintenance1.[0m
+[0mFossilize INFO: Overriding serialization path: "/home/aziz/.local/share/Steam/steamapps/shadercache/813780/fozpipelinesv6/steamapprun_pipeline_cache".[0m
+[0m[Gamescope WSI] Forcing on VK_EXT_swapchain_maintenance1.[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0mFossilize INFO: Overriding serialization path: "/home/aziz/.local/share/Steam/shader_cache_temp_dir_d3d11_64/fozpipelinesv6/steamapprun_pipeline_cache".[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0msteam-runtime-launcher-service[367574]: I: Running spawn command /bin/sh[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mProtonFixes[371088] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mProtonFixes[371088] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mntsync: up and running.[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid ef[0m[0mfective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mFossilize INFO: Overriding serialization path: "/home/aziz/.local/share/Steam/shader_cache_temp_dir_d3d12_64/fozpipelinesv6/steamapprun_pipeline_cache".[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0msteam-runtime-launcher-service[367574]: I: Running spawn command /bin/sh[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0mProtonFixes[371725] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mProton: Upgrading prefix from GE-Proton11-5 to GE-Proton11-3 (/home/aziz/.local/share/Steam/steamapps/compatdata/0/)[0m
+[0mProton: Prefix has an invalid version?! You may want to back up user files and delete this prefix.[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mProtonFixes[371725] INFO: Setting up FSR4 version default.[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mProtonFixes[371725] INFO: Automatic FSR4 upgrade enabled.[0m
+[0mProtonFixes[371725] WARN: Skipping fix execution. We are probably running a unit test.[0m
+[0mntsync: up and running.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[?25l[0m[27m[24m[J[0m[49m[27m[24m[35m❯[0m[35m[49m[39m[27m[24m [K[?25h[?2004l
+[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[31m❯[0m[31m[49m[31m[0m[31m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[21C[0m[49m[38;5;226mSIGINT(2)[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[39m[30D[?2004h[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[31m❯[0m[31m[49m[31m[0m[31m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[21C[0m[49m[38;5;226mSIGINT(2)[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[39m[30D[?25h[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[H[2J[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[31m❯[0m[31m[49m[31m[0m[31m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[21C[0m[49m[38;5;226mSIGINT(2)[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[39m[30D[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[31m❯[0m[31m[49m[31m[0m[31m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[21C[0m[49m[38;5;226mSIGINT(2)[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[39m[30D[?25h[?2004l
+zsh: you have running jobs.
+[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[31m❯[0m[31m[49m[31m[0m[31m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[21C[0m[49m[38;5;226mSIGINT(2)[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[39m[30D[?2004h[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+c[4mc[24m[4mc[24m[90mlear[39m[4mc[39m[4ml[24m[24m[1m[31mc[24m[1m[31ml[0m[39m[1m[31mc[1m[31ml[1m[31me[0m[39m[1m[31me[1m[31ma[0m[39m[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[1m[31ma[1m[31mr[0m[39m[0m[32mc[0m[32ml[0m[32me[0m[32ma[0m[32mr[39m[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m "mangoapp" process shut down. Restarting.[0m
+[0mlibdecor-gtk-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-gtk.so': failed to init[0m
+[0mlibdecor-cairo-WARNING: Could not get required globals[0m
+[0mFailed to load plugin 'libdecor-cairo.so': failed to init[0m
+[0mNo plugins found, falling back on no decorations[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [types/xdg_shell/wlr_xdg_surface.c:267] A client has committed an invalid effective window geometry (0,0 0x0); this will result in client disconnection in the future[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[0mGlfw Error 65550: X11: Platform not initialized[0m
+[?25l[0m[27m[24m[J[0m[49m[27m[24m[31m❯[0m[31m[49m[39m[27m[24m [32mclear[39m[K[?25h[?2004l
+[1m[7m%[27m[1m[0m                                                      [0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[31m❯[0m[31m[49m[31m[0m[31m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[21C[0m[49m[38;5;226mSIGINT(2)[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[39m[30D[?2004h[H[2J[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[31m❯[0m[31m[49m[31m[0m[31m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[21C[0m[49m[38;5;226mSIGINT(2)[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[39m[30D[?25l[0m[27m[24m[J[0m[36m[49m[39m[0m[49m[34m~/.dotfiles[0m[34m[49m[34m[0m[34m[49m [0m[34m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242mnixos[0m[38;5;242m[49m[38;5;242m*[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[38;5;242m[0m[38;5;242m[49m[36m ⇡[0m[36m[49m[38;5;242m[0m[38;5;242m[49m [0m[38;5;242m[49m[31m❯[0m[31m[49m[31m[0m[31m[49m[30m[0m[30m[49m[39m [0m[49m[39m[K[21C[0m[49m[38;5;226mSIGINT(2)[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[38;5;226m[0m[38;5;226m[49m[39m[30D[?25h[?2004l
+zsh: warning: 1 jobs SIGHUPed
+[1]  + hangup     steam
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m Parent of gamescopereaper was killed. Killing children.[0m
+[0m[gamescopereaper] [[0;34mInfo[0m]  [0;37mreaper:[0m Parent of gamescopereaper was killed. Killing children.[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [xwayland/server.c:217] Restarting Xwayland[0m
+[0m[gamescope] [[0;34mInfo[0m]  [0;37mwlserver:[0m [xwayland/server.c:107] Starting Xwayland on :1[0m
+
+Script done on 2026-08-12 17:50:54+05:00 [COMMAND_EXIT_CODE="130"]

@@ -1,0 +1,61 @@
+env=QT_QPA_PLATFORMTHEME,xdgdesktopportal
+env=QT_QPA_PLATFORM,wayland;xcb
+env=QT_AUTO_SCREEN_SCALE_FACTOR,1
+bind=alt,h,focusmon,left
+bind=alt,i,focusmon,right
+bind=none,print,spawn,sh/freeze-region.sh
+bind=super,t,togglefloating
+bind=ALT,z,toggle_scratchpad
+mousebind=SUPER,btn_left,moveresize,curmove
+mousebind=SUPER,btn_right,moveresize,curresize
+windowrule=isfloating:1,title:Search Actions,appid:gimp
+windowrule=isfloating:1,appid:org.kde.kdeconnect.daemon
+bind=ctrl,m,spawn,rofi -modi clipboard:~/git/cliphist/contrib/cliphist-rofi-img -show clipboard -show-icons
+exec-once=mmsg dispatch reload_config
+exec-once=wl-paste --type image --watch cliphist store
+exec-once=wl-paste --type text --watch cliphist store
+exec-once=gammastep
+exec-once=solaar --window=hide
+bind=NONE,F13,switch_keyboard_layout
+xkb_rules_layout=us,ru
+bind=super,tab,focusstack,next
+rootcolor=0x00000000
+
+bind=super,r,spawn,rofi -show drun
+bind=super,return,spawn,foot
+bind=super,s,reload_config
+
+bind=super+shift,m,quit
+bind=super,b,killclient
+bind=super,f,togglefullscreen
+bind=super+shift,f,togglefakefullscreen
+bind=ALT,a,togglemaximizescreen,
+mouse_natural_scrolling=0
+bind=super,h,focusdir,left
+bind=super,i,focusdir,right
+bind=super,e,focusdir,up
+bind=super,a,focusdir,down
+bind=super+shift,i,exchange_client,right
+bind=super+shift,h,exchange_client,left
+
+bind=Ctrl,1,view,1,0
+bind=Ctrl,2,view,2,0
+bind=Ctrl,3,view,3,0
+bind=Ctrl,4,view,4,0
+bind=Ctrl,5,view,5,0
+bind=Ctrl,6,view,6,0
+bind=Ctrl,7,view,7,0
+bind=Ctrl,8,view,8,0
+bind=Ctrl,9,view,9,0
+
+bind=ALT,e,set_proportion,1.0
+bind=ALT,x,switch_proportion_preset,
+bind=super,n,setlayout,scroller
+bind=super,Left,scroller_stack,left
+bind=super,Right,scroller_stack,right
+bind=super,Up,scroller_stack,up
+bind=super,Down,scroller_stack,down
+bind=super,u,viewtoleft
+bind=super,o,viewtoright
+
+source=~/.config/mango/monitors.conf

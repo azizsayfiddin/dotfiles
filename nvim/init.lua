@@ -457,7 +457,7 @@ require('lazy').setup({
       -- os.date('%H%M') returns a string like "1730", converted to number 1730
       local current_time = tonumber(os.date('%H%M'))
 
-      if current_time >= 1700 or current_time < 500 then
+      if current_time >= 1600 or current_time < 500 then
         vim.o.background = 'dark'
       else
         vim.o.background = 'light'

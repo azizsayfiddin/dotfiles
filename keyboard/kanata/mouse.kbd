@@ -1,0 +1,67 @@
+(defcfg
+  process-unmapped-keys yes
+  concurrent-tap-hold true
+  danger-enable-cmd yes
+  log-layer-changes no
+  allow-hardware-repeat false
+  linux-dev-names-include (
+    "Logitech G203 LIGHTSYNC Gaming Mouse Keyboard"
+    "Logitech G203 LIGHTSYNC Gaming Mouse"
+    "foostan Corne v4"
+  )
+)
+(deflocalkeys-linux
+  fw 277
+)
+
+(defsrc
+  fw
+  mlft
+  lctl
+  mwu
+  mwd
+)
+
+(deflayermap base
+  fw f16
+  ;;mrgt (fork mrgt (multi (unmod (lmet) nop9) C-mlft) (lmet))
+  ;;mrgt (fork mrgt @dc (lctl))
+  ;;mlft (multi (unmod (lctl) nop0) lctl (macro 60) mlft)
+  ;;mlft (fork mlft (multi (unmod (lmet) nop0) lctl mlft) (lmet))
+  mlft @mlft
+  ;;lmet (multi lctl (layer-while-held lmet))
+)
+
+(deflayermap aoe
+  fw f16
+  lmet (multi lctl (layer-while-held lmet))
+  ;;mlft (fork mlft (multi (unmod nop0) @dc) (lctl))
+  mlft @mlft
+  ;;mlft (fork mlft (multi (unmod nop0) C-mlft) (lmet))
+  ;;mlft (multi (unmod (lctl) nop0) lctl (macro 60) mlft)
+)
+
+(deflayermap lmet
+  ;;mrgt (multi (release-key lmet) lctl mlft)
+  i (multi (unmod (lctl) nop0) M-i)
+  h (multi (unmod (lctl) nop0) M-h)
+  a (multi (unmod (lctl) nop0) M-a)
+  s (multi (unmod (lctl) nop0) M-s)
+  f (multi (unmod (lctl) nop0) M-f)
+  c (multi (unmod (lctl) nop0) M-c)
+  ret (multi (unmod (lctl) nop0) M-ret)
+  tab (multi (unmod (lctl) nop0) M-tab)
+  mwd (multi (unmod (lctl) nop0) M-mwd)
+  mwu (multi (unmod (lctl) nop0) M-mwu)
+  mlft mlft
+  ;;mlft (multi (unmod (lctl) nop0) lctl (macro 60) mlft)
+)
+
+(defalias
+  dc (multi (unmod nop0) (macro mlft 1 mlft))
+  mlft (switch
+    ((not lmet)) (multi (unmod (lmet) nop0) mlft) break
+    (lctl) @dc break
+    (lmet) (multi (unmod (lmet) nop0) (macro lctl 60 mlft)) break
+  )
+)

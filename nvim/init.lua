@@ -33,15 +33,6 @@ vim.o.wrapscan = false
 vim.o.hlsearch = true
 vim.o.incsearch = true
 vim.o.showcmd = false
---vim.g.loaded_netrw = 1
---vim.g.loaded_netrwPlugin = 1
-
---vim.pack.add({
---  { src = 'https://github.com/nvim-tree/nvim-web-devicons' },
---  { src = 'https://github.com/nvim-tree/nvim-tree.lua' },
---})
---
---require("nvim-tree").setup()
 
 vim.schedule(function()
   vim.o.clipboard = 'unnamedplus'
@@ -399,7 +390,7 @@ require('lazy').setup({
         json = { 'biome' },
         jsonc = { 'biome' },
         nix = { 'alejandra' },
-        sh = { 'shfmt' },
+        --sh = { 'shfmt' },
         html = { 'prettier' },
         c = { 'clang-format' },
         cpp = { 'clang-format' }

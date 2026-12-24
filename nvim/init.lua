@@ -60,8 +60,11 @@ map({ 'n', 'v', 'o' }, 'T', 'I', opts)
 map({ 'n', 'v', 'o' }, 's', 'a', opts)
 map({ 'n', 'v', 'o' }, 'S', 'A', opts)
 
-map({ 'n', 'v', 'o' }, 'a', 'gj', opts)
-map({ 'n', 'v', 'o' }, 'e', 'gk', opts)
+map({ 'n', 'v', 'o' }, 'a', 'j', opts)
+map({ 'n', 'v', 'o' }, 'ga', 'gj', opts)
+map({ 'n', 'v', 'o' }, 'e', 'k', opts)
+map({ 'n', 'v', 'o' }, 'ge', 'gk', opts)
+map({ 'n', 'v', 'o' }, 'gn', 'ga', opts)
 map({ 'n', 'v', 'o' }, 'i', 'l', opts)
 
 map({ 'n', 'v', 'o' }, 'l', 'w', opts)
@@ -72,9 +75,13 @@ map({ 'n', 'v', 'o' }, 'W', 'E', opts)
 
 map({ 'n', 'v' }, 'm', 'x', opts)
 
-map('n', '<C-s>', ':w<CR>', opts)
-map('i', '<C-s>', '<Esc>:w<CR>gi', opts)
-map('v', '<C-s>', '<Esc>:w<CR>gv', opts)
+map('n', '<C-S-s>', ':w<CR>', opts)
+map('i', '<C-S-s>', '<Esc>:w<CR>gi', opts)
+map('v', '<C-S-s>', '<Esc>:w<CR>gv', opts)
+
+map('n', '<C-s>', ':noa w<CR>', opts)
+map('i', '<C-s>', '<Esc>:noa w<CR>gi', opts)
+map('v', '<C-s>', '<Esc>:noa w<CR>gv', opts)
 map('n', '<Esc>', '<cmd>nohlsearch<CR>', opts)
 
 vim.keymap.set('n', '<C-l>', ':Lazy<CR>')

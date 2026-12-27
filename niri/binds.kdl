@@ -1,30 +1,33 @@
 binds {
     Mod+Shift+Alt+C { debug-toggle-damage; }
     Mod+Shift+Alt+S { toggle-debug-tint; }
-    mod+z {spawn "~/.cargo/bin/shmooz";}
-    mod+b {expand-column-to-available-width;}
-    mod+n {switch-preset-column-width;}
-    XF86Launch6 { switch-layout "2"; }
-    XF86Launch5 { switch-layout "1"; }
-    XF86Tools { switch-layout "0"; }
+    mod+z { spawn "~/.cargo/bin/shmooz"; }
+    mod+b { expand-column-to-available-width; }
+    mod+n { switch-preset-column-width; }
+    XF86Launch6 { spawn "dash" "-c" "niri msg action switch-layout \"2\" && fcitx5-remote -s keyboard-us"; }
+    XF86Launch5 { spawn "dash" "-c" "niri msg action switch-layout \"1\" && fcitx5-remote -s keyboard-us"; }
+    XF86Launch7 { spawn "fcitx5-remote" "-s" "rime"; }
+    XF86Tools { spawn "dash" "-c" "niri msg action switch-layout \"0\" && fcitx5-remote -s keyboard-us"; }
     Mod+Escape { toggle-keyboard-shortcuts-inhibit; }
     Mod+comma { spawn "gnome-clocks"; }
-    Mod+J {spawn "zathura" "~/Documents/books/social/emotional-intellect/nonviolent-communication/Nonviolent Communication 2015.pdf";}
+    Mod+J { spawn "zathura" "~/Documents/books/social/emotional-intellect/nonviolent-communication/Nonviolent Communication 2015.pdf"; }
     Mod+Return { spawn "footclient"; }
-//    Mod+D { close-window; }
-    Mod+M { close-window; }
+    Mod+D { spawn "dash" "-c" "$HOME/.local/bin/ar-replay.sh"; }
+    Mod+T { close-window; }
     Mod+S repeat=false { toggle-overview; }
-    Mod+V { toggle-window-floating;}
-    Mod+G { switch-focus-between-floating-and-tiling;}
-    Mod+L { spawn "systemctl" "suspend";}
-    Mod+q { spawn "systemctl" "poweroff";}
-    Mod+t { power-off-monitors;}
-    mod+d { spawn "/usr/lib/hyprwhspr/config/hyprland/hyprwhspr-tray.sh" "record"; }
+    Mod+V { toggle-window-floating; }
+    Mod+G { switch-focus-between-floating-and-tiling; }
+    Mod+L { spawn "systemctl" "suspend"; }
+    Mod+Alt+q { spawn "systemctl" "poweroff"; }
+    Mod+m { power-off-monitors; }
+    mod+alt+d { spawn "/usr/lib/hyprwhspr/config/hyprland/hyprwhspr-tray.sh" "record"; }
 
-    Mod+Shift+WheelScrollDown cooldown-ms=150 { focus-workspace-down; }
-    Mod+Shift+WheelScrollUp cooldown-ms=150 { focus-workspace-up; }
-    Mod+WheelScrollDown cooldown-ms=150 { focus-column-left; }
-    Mod+WheelScrollUp cooldown-ms=150 { focus-column-right ; }
+    Mod+Alt+WheelScrollDown cooldown-ms=120 { focus-workspace-down; }
+    Mod+Alt+WheelScrollUp cooldown-ms=120 { focus-workspace-up; }
+    Mod+WheelScrollDown cooldown-ms=120 { focus-column-left; }
+    Mod+WheelScrollUp cooldown-ms=120 { focus-column-right; }
+    Mod+Shift+WheelScrollDown cooldown-ms=120 { move-column-left; }
+    Mod+Shift+WheelScrollUp cooldown-ms=120 { move-column-right; }
     Mod+O   { focus-workspace-down; }
     Mod+U   { focus-workspace-up; }
     Mod+Shift+A     { focus-monitor-down; }
@@ -34,7 +37,7 @@ binds {
     Alt+H { focus-monitor-left; }
     Mod+H { focus-column-left; }
     Mod+I { focus-column-right; }
-    Mod+A { focus-column-right; }
+    //Mod+A { focus-column-right; }
     Mod+Left { focus-column-left; }
     Mod+Right { focus-column-right; }
 
@@ -42,16 +45,17 @@ binds {
     Mod+F { maximize-window-to-edges; }
     Mod+Shift+F { fullscreen-window; }
 
-    Mod+R { spawn "rofi" "-show" "drun" "-show-icons" ; }
+    Mod+R { spawn "rofi" "-show" "drun" "-show-icons"; }
 
     Ctrl+Alt+L { spawn "swaylock"; }
     Mod+P { spawn "zen-browser" "-P" "aziz"; }
-    Mod+K { spawn "helium" "--password-store=basic"; }
-    Mod+C { spawn "dash" "-c" "rofi -modi clipboard:~/git/cliphist/contrib/cliphist-rofi-img -show clipboard -show-icons" ;}
-    Mod+Space { spawn "rofi" "-show" "window" "-show-icons" ;}
-    Ctrl+Apostrophe { spawn "bemoji" "--noline" "--clip" ;}
+    Mod+K { spawn "dash" "-c" "helium-browser --password-store=basic"; }
+    //Mod+C { spawn "dash" "-c" "rofi -modi clipboard:~/git/cliphist/contrib/cliphist-rofi-img -show clipboard -show-icons"; }
+    Mod+C { spawn "dash" "-c" "cliphist list | rofi -dmenu | cliphist decode | wl-copy"; }
+    Mod+Space { spawn "rofi" "-show" "window" "-show-icons"; }
+    Ctrl+Apostrophe { spawn "bemoji" "--noline" "--clip"; }
 
-    Mod+Shift+P { power-off-monitors; }
+    //Mod+Shift+P { power-off-monitors; }
 
     Mod+Shift+H { move-column-left; }
     Mod+Shift+I { move-column-right; }
@@ -66,8 +70,8 @@ binds {
     XF86AudioLowerVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "0.01-"; }
     Shift+XF86AudioRaiseVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "0.01+"; }
     Shift+XF86AudioLowerVolume allow-when-locked=true { spawn "wpctl" "set-volume" "@DEFAULT_AUDIO_SINK@" "0.01-"; }
-    XF86AudioMute        allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SINK@" "toggle"; }
-    XF86AudioMicMute     allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SOURCE@" "toggle"; }
+    XF86AudioMute allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SINK@" "toggle"; }
+    XF86AudioMicMute allow-when-locked=true { spawn "wpctl" "set-mute" "@DEFAULT_AUDIO_SOURCE@" "toggle"; }
     XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "--quiet" "s" "10%-"; }
     XF86MonBrightnessUp allow-when-locked=true { spawn "brightnessctl" "--quiet" "s-" "10%+"; }
     Shift+XF86MonBrightnessDown allow-when-locked=true { spawn "brightnessctl" "--quiet" "s" "1%-"; }
@@ -76,14 +80,14 @@ binds {
     Mod+Alt+O         { move-column-to-workspace-down; }
     Mod+Alt+U         { move-column-to-workspace-up; }
 
-    Mod+Alt+I {move-column-to-monitor-right;}
-    Mod+Alt+h {move-column-to-monitor-left;}
+    Mod+Alt+I { move-column-to-monitor-right; }
+    Mod+Alt+h { move-column-to-monitor-left; }
 
     Mod+Backspace { focus-workspace-previous; }
 
-    Print { screenshot; }
+    Alt+Print { screenshot; }
     Ctrl+Print { screenshot-screen show-pointer=false; }
-    Alt+Print { screenshot-window; }
+    Print { screenshot-window; }
 
     super+Shift+M { quit; }
 }

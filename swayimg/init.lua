@@ -1,10 +1,10 @@
-swayimg.mode = "viewer"                                -- mode at startup
+swayimg.mode = "viewer"           -- mode at startup
 swayimg.antialiasing = true
-swayimg.decoration = true                              -- window title/buttons/borders
-swayimg.overlay = false                                -- window overlay mode
-swayimg.exif_orientation = true                        -- image orientation by EXIF
-swayimg.dnd_button = "MouseRight"                      -- drag-and-drop mouse button
-swayimg.format_conf = { raw = {camera_wb = true} }
+swayimg.decoration = true         -- window title/buttons/borders
+swayimg.overlay = false           -- window overlay mode
+swayimg.exif_orientation = true   -- image orientation by EXIF
+swayimg.dnd_button = "MouseRight" -- drag-and-drop mouse button
+swayimg.format_conf = { raw = { camera_wb = true } }
 swayimg.set_window_size(400, 200)
 
 --------------------------------------------------------------------------------
@@ -33,15 +33,17 @@ swayimg.text.status_timeout = 3      -- status message hide timeout
 --------------------------------------------------------------------------------
 -- Image viewer mode
 --------------------------------------------------------------------------------
-swayimg.on_window_resize(function()
-  swayimg.viewer.set_fix_position("center")
-  swayimg.viewer.set_fix_scale("fit")
-end)
+--swayimg.on_window_resize(function()
+--  if swayimg.mode == "viewer" then
+--    swayimg.viewer.set_fix_position("center")
+--    swayimg.viewer.set_fix_scale("fit")
+--  end
+--end)
 swayimg.dnd_button = "MouseLeft"
 swayimg.viewer.default_scale = "fit"                            -- default image scale
 swayimg.viewer.default_position = "center"                      -- default image position
 swayimg.viewer.drag_button = "MouseLeft"                        -- mouse button to drag image
-swayimg.viewer.autocenter = true                                -- enable automatic centering
+swayimg.viewer.autopos = "center"                               -- enable automatic centering
 swayimg.viewer.loop = true                                      -- enable image list loop mode
 swayimg.viewer.preload = 1                                      -- number of images to preload
 swayimg.viewer.history = 1                                      -- number of images in history cache
@@ -63,13 +65,17 @@ swayimg.viewer.on_key("q", function()
   swayimg.exit()
 end)
 
+swayimg.viewer.on_key("я", function()
+  swayimg.exit()
+end)
+
 -- switch to gallery mode
 swayimg.viewer.on_key("Return", function()
   swayimg.mode = "gallery"
 end)
 -- switch to slide show mode
 swayimg.viewer.on_key("t", function()
-  swayimg.set_mode("slideshow")
+  swayimg.mode = "slideshow"
 end)
 
 -- show/hide text overlay
@@ -96,7 +102,7 @@ swayimg.viewer.on_key("f", function()
 end)
 
 -- toggle anti-aliasing
-swayimg.viewer.on_key("a", function()
+swayimg.viewer.on_key("c", function()
   swayimg.antialiasing = not swayimg.antialiasing
 end)
 
@@ -125,7 +131,7 @@ swayimg.viewer.on_key("minus", function()
 end)
 
 -- reset scale/position
-swayimg.viewer.on_key("backspace", function()
+swayimg.viewer.on_key("g", function()
   swayimg.viewer.reset()
 end)
 
@@ -155,6 +161,16 @@ swayimg.viewer.on_key("prior", function()
   swayimg.viewer.open("prev")
 end)
 
+swayimg.viewer.on_key("i", function()
+  swayimg.viewer.open("next")
+end)
+swayimg.viewer.on_key("a", function()
+  swayimg.viewer.open("next")
+end)
+swayimg.viewer.on_key("h", function()
+  swayimg.viewer.open("prev")
+end)
+
 -- stop animation and show next/previous frame
 swayimg.viewer.on_key("Shift+next", function()
   swayimg.viewer.frame = swayimg.viewer.frame + 1
@@ -167,34 +183,56 @@ swayimg.viewer.on_key("Shift+prior", function()
 end)
 
 -- move image across the window (mouse/touchpad)
-swayimg.viewer.on_mouse("ScrollDown", function()
-  local pos = swayimg.viewer.get_position()
-  swayimg.viewer.set_abs_position(pos.x, pos.y - 30)
-end)
-swayimg.viewer.on_mouse("ScrollUp", function()
-  local pos = swayimg.viewer.get_position()
-  swayimg.viewer.set_abs_position(pos.x, pos.y + 30)
-end)
-swayimg.viewer.on_mouse("ScrollLeft", function()
-  local pos = swayimg.viewer.get_position()
-  swayimg.viewer.set_abs_position(pos.x - 30, pos.y)
-end)
-swayimg.viewer.on_mouse("ScrollRight", function()
-  local pos = swayimg.viewer.get_position()
-  swayimg.viewer.set_abs_position(pos.x + 30, pos.y)
+
+swayimg.viewer.on_scroll(function(kmods, horizontal, vertical)
+  print("horizontal:", horizontal, "vertical:", vertical)
+  if kmods == "Ctrl" then
+    -- zoom in/out
+    if vertical ~= 0 then
+      local mouse = swayimg.get_mouse_pos()
+      local scale = swayimg.viewer.scale
+      swayimg.viewer.set_abs_scale(scale - scale * vertical / 10.0, mouse.x, mouse.y)
+    end
+  elseif kmods == "Shift" then
+    -- pan horizontally with Shift + vertical wheel
+    local pos = swayimg.viewer.get_position()
+    swayimg.viewer.set_abs_position(pos.x + math.floor(vertical * 50), pos.y)
+  else
+    -- move image across the window
+    local pos = swayimg.viewer.get_position()
+    swayimg.viewer.set_abs_position(pos.x + math.floor(horizontal * 50),
+      pos.y + math.floor(vertical * 50))
+  end
 end)
 
+--swayimg.viewer.on_mouse("ScrollDown", function()
+--  local pos = swayimg.viewer.get_position()
+--  swayimg.viewer.set_abs_position(pos.x, pos.y - 30)
+--end)
+--swayimg.viewer.on_mouse("ScrollUp", function()
+--  local pos = swayimg.viewer.get_position()
+--  swayimg.viewer.set_abs_position(pos.x, pos.y + 30)
+--end)
+--swayimg.viewer.on_mouse("ScrollLeft", function()
+--  local pos = swayimg.viewer.get_position()
+--  swayimg.viewer.set_abs_position(pos.x - 30, pos.y)
+--end)
+--swayimg.viewer.on_mouse("ScrollRight", function()
+--  local pos = swayimg.viewer.get_position()
+--  swayimg.viewer.set_abs_position(pos.x + 30, pos.y)
+--end)
+
 -- zoom in/out (mouse/touchpad)
-swayimg.viewer.on_mouse("Ctrl+ScrollUp", function()
-  local mouse = swayimg.get_mouse_pos()
-  local scale = swayimg.viewer.scale
-  swayimg.viewer.set_abs_scale(scale + scale / 10, mouse.x, mouse.y)
-end)
-swayimg.viewer.on_mouse("Ctrl+ScrollDown", function()
-  local mouse = swayimg.get_mouse_pos()
-  local scale = swayimg.viewer.scale
-  swayimg.viewer.set_abs_scale(scale - scale / 10, mouse.x, mouse.y)
-end)
+--swayimg.viewer.on_mouse("Ctrl+ScrollUp", function()
+--  local mouse = swayimg.get_mouse_pos()
+--  local scale = swayimg.viewer.scale
+--  swayimg.viewer.set_abs_scale(scale + scale / 10, mouse.x, mouse.y)
+--end)
+--swayimg.viewer.on_mouse("Ctrl+ScrollDown", function()
+--  local mouse = swayimg.get_mouse_pos()
+--  local scale = swayimg.viewer.scale
+--  swayimg.viewer.set_abs_scale(scale - scale / 10, mouse.x, mouse.y)
+--end)
 
 --------------------------------------------------------------------------------
 -- Slide show mode, same config as for viewer mode with some difference
@@ -206,15 +244,27 @@ swayimg.slideshow.set_window_background("auto")     -- window background mode
 swayimg.slideshow.text = { topleft = { "{name}" } } -- text layer scheme
 
 -- switch to viewer mode
-swayimg.slideshow.on_key("s", function()
+swayimg.slideshow.on_key("t", function()
   swayimg.mode = "viewer"
+end)
+swayimg.slideshow.on_key("f", function()
+  swayimg.fullscreen = not swayimg.fullscreen
+end)
+swayimg.slideshow.on_key("q", function()
+  swayimg.exit()
+end)
+swayimg.slideshow.on_key("c", function()
+  swayimg.antialiasing = not swayimg.antialiasing
+end)
+swayimg.slideshow.on_key("g", function()
+  swayimg.viewer.reset()
 end)
 
 --------------------------------------------------------------------------------
 -- Gallery mode
 --------------------------------------------------------------------------------
-swayimg.gallery.thumb_size = 200              -- thumbnail size in pixels
-swayimg.gallery.aspect = "fill"               -- thumbnail aspect ratio
+swayimg.gallery.thumb_size = 763              -- thumbnail size in pixels
+swayimg.gallery.aspect = "fit"                -- thumbnail aspect ratio
 swayimg.gallery.padding_size = 5              -- padding between thumbnails
 swayimg.gallery.border_size = 5               -- border size for selected thumbnail
 swayimg.gallery.border_color = 0xffaaaaaa     -- border color for selected thumbnail
@@ -246,9 +296,9 @@ end)
 swayimg.gallery.on_key("Return", function()
   swayimg.mode = "viewer"
 end)
--- switch to slide show mode
+
 swayimg.gallery.on_key("s", function()
-  swayimg.mode = "slideshow"
+  swayimg.text.visible = not swayimg.text.visible
 end)
 
 -- show/hide text overlay
@@ -275,7 +325,7 @@ swayimg.gallery.on_key("f", function()
 end)
 
 -- toggle anti-aliasing
-swayimg.gallery.on_key("a", function()
+swayimg.gallery.on_key("c", function()
   swayimg.antialiasing = not swayimg.antialiasing
 end)
 
@@ -293,6 +343,18 @@ swayimg.gallery.on_key("home", function()
 end)
 swayimg.gallery.on_key("end", function()
   swayimg.gallery.select("last")
+end)
+swayimg.gallery.on_key("e", function()
+  swayimg.gallery.select("up")
+end)
+swayimg.gallery.on_key("a", function()
+  swayimg.gallery.select("down")
+end)
+swayimg.gallery.on_key("h", function()
+  swayimg.gallery.select("left")
+end)
+swayimg.gallery.on_key("i", function()
+  swayimg.gallery.select("right")
 end)
 swayimg.gallery.on_key("up", function()
   swayimg.gallery.select("up")
@@ -314,23 +376,23 @@ swayimg.gallery.on_key("prior", function()
 end)
 
 -- select another thumbnail (mouse/touchpad)
-swayimg.gallery.on_mouse("ScrollUp", function()
-  swayimg.gallery.select("up")
-end)
-swayimg.gallery.on_mouse("ScrollDown", function()
-  swayimg.gallery.select("down")
-end)
-swayimg.gallery.on_mouse("ScrollLeft", function()
-  swayimg.gallery.select("left")
-end)
-swayimg.gallery.on_mouse("ScrollRight", function()
-  swayimg.gallery.select("right")
-end)
+--swayimg.gallery.on_mouse("ScrollUp", function()
+--  swayimg.gallery.select("up")
+--end)
+--swayimg.gallery.on_mouse("ScrollDown", function()
+--  swayimg.gallery.select("down")
+--end)
+--swayimg.gallery.on_mouse("ScrollLeft", function()
+--  swayimg.gallery.select("left")
+--end)
+--swayimg.gallery.on_mouse("ScrollRight", function()
+--  swayimg.gallery.select("right")
+--end)
 
 -- thumbnail zoom in/out (mouse/touchpad)
-swayimg.gallery.on_mouse("Ctrl+ScrollUp", function()
-  swayimg.gallery.thumb_size = swayimg.gallery.thumb_size + 10
-end)
-swayimg.gallery.on_mouse("Ctrl+ScrollDown", function()
-  swayimg.gallery.thumb_size = swayimg.gallery.thumb_size - 10
-end)
+--swayimg.gallery.on_mouse("Ctrl+ScrollUp", function()
+--  swayimg.gallery.thumb_size = swayimg.gallery.thumb_size + 10
+--end)
+--swayimg.gallery.on_mouse("Ctrl+ScrollDown", function()
+--  swayimg.gallery.thumb_size = swayimg.gallery.thumb_size - 10
+--end)

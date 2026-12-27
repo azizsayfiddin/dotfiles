@@ -1,3 +1,4 @@
+alias c=newsboat
 alias -s txt=nvim html=nvim conf=nvim
 alias t=nmas
 
@@ -198,3 +199,4 @@ alias oc="opencode"
 alias k=kanata
 alias a=alejandra
 alias p="sudo htop"
+alias r="home-manager switch --flake ~/nix"

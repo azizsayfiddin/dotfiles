@@ -22,6 +22,3 @@ source ~/.dotfiles/zshrc/doas.zsh
 source ~/.dotfiles/zshrc/network.zsh
 source ~/.dotfiles/zshrc/wayland.zsh
 source ~/.dotfiles/zshrc/fedora.zsh
-
-# opencode
-export PATH=/home/aziz/.opencode/bin:$PATH

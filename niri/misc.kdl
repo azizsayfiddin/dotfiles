@@ -12,7 +12,7 @@ spawn-at-startup "udiskie"
 spawn-at-startup "noctalia"
 spawn-at-startup "dash" "-c" "echo 0 | sudo tee /sys/class/leds/*/brightness"
 
-screenshot-path "~/Pictures/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
+screenshot-path "~/Screenshots/Screenshot from %Y-%m-%d %H-%M-%S.png"
 
 environment {
     QT_QPA_PLATFORMTHEME "xdgdesktopportal:qt6ct:qt5ct"
@@ -45,4 +45,8 @@ hotkey-overlay {
 }
 debug {
     force-tearing
+    restrict-primary-scanout-to-matching-format
+}
+overview {
+    zoom 0.75
 }

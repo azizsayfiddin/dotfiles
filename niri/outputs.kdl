@@ -1,7 +1,7 @@
 output "eDP-1" {
     off
-    mode "1920x1200"
-    scale 2
+    mode "1920x1200@60.003"
+    scale 1.6
     position x=-960 y=0
     variable-refresh-rate
 }
@@ -20,5 +20,8 @@ output "DP-2" {
 output "DP-1" {
     scale 2.4
     position x=0 y=0
+
+    variable-refresh-rate
+
     focus-at-startup
 }

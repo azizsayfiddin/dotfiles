@@ -1,5 +1,5 @@
 window-rule {
-    match app-id=r#"firefox$"# title="^Picture-in-Picture$"
+    match app-id=r"firefox$" title="^Picture-in-Picture$"
     open-floating true
 }
 
@@ -10,18 +10,18 @@ window-rule {
 //}
 
 window-rule {
-    match app-id=r#"^tutanota-desktop$"#
+    match app-id=r"^tutanota-desktop$"
     open-on-workspace "mail"
     open-fullscreen true
 }
 
 window-rule {
-    match app-id=r#"^vesktop$"#
+    match app-id=r"^vesktop$"
     open-on-workspace "discord"
     open-fullscreen true
 }
 window-rule {
-    match app-id=r#"^org.keepassxc.KeePassXC$"#
+    match app-id=r"^org.keepassxc.KeePassXC$"
     open-on-workspace "keepassxc"
     open-fullscreen true
 }
@@ -53,5 +53,9 @@ window-rule {
 
 window-rule {
     match app-id="steam_app_813780"
+    open-fullscreen true
+}
+window-rule {
+    match app-id="kvantumpreview"
     open-fullscreen true
 }

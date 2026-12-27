@@ -1,9 +1,11 @@
 input {
+    workspace-auto-back-and-forth
+
     keyboard {
         repeat-delay 600
         repeat-rate 50
         xkb {
-            layout "us(altgr-intl),ru,uz(basic)"
+            layout "us,ru,uz(basic)"
         }
     }
 
@@ -19,6 +21,7 @@ input {
     mouse {
         natural-scroll
         //scroll-method "on-button-down"
+        //scroll-factor 10
         scroll-button 275
         accel-profile "flat"
     }
@@ -29,5 +32,5 @@ input {
         accel-profile "flat"
     }
 
-    focus-follows-mouse // max-scroll-amount="0%"
+    focus-follows-mouse max-scroll-amount="0%" // max-scroll-amount="0%"
 }

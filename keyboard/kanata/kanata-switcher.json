@@ -1,6 +1,27 @@
 [
-	{
-		"class": "^steam_app_813780",
-		"layer": "aoe"
-	}
+    {
+        "class": "^steam_app_813780",
+        "layer": "aoe"
+    },
+    {
+        "title": "Arizona",
+        "class": "steam_app_default",
+        "layer": "arizona"
+    },
+    {
+        "class": "^bg3",
+        "layer": "bg3"
+    },
+    {
+        "title": "^Yazi.*",
+        "layer": "yazi"
+    },
+    {
+        "class": "^fortniteclient-win64-shipping.exe",
+        "layer": "fortnite"
+    },
+    {
+        "class": "^gimp",
+        "layer": "gimp"
+    }
 ]

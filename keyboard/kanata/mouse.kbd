@@ -3,7 +3,7 @@
   concurrent-tap-hold true
   danger-enable-cmd yes
   log-layer-changes no
-  allow-hardware-repeat false
+  allow-hardware-repeat true
   linux-dev-names-include (
     "Logitech G203 LIGHTSYNC Gaming Mouse Keyboard"
     "Logitech G203 LIGHTSYNC Gaming Mouse"
@@ -23,7 +23,7 @@
 )
 
 (deflayermap base
-  fw mmid
+  f17 mmid
   ;;prtsc \
   ;;bspc (multi lalt (layer-while-held lalt))
   ;;mlft (fork mlft (multi (unmod (lctl) nop0) (on-press press-vkey dc) (on-release release-vkey dc)) (lctl))
@@ -42,7 +42,7 @@
 )
 
 (deflayermap aoe
-  fw f16
+  fw f17
   lmet (multi lctl (layer-while-held lmet))
   mlft (fork mlft (multi (unmod (lctl) nop0) @dc) (lctl))
   prtsc \
@@ -73,7 +73,7 @@
   v k
   b j
   l u
-  d o
+  d (unmod (lctl) esc)
   w f
   z '
   f (multi (unmod (lctl) nop0) M-f)
@@ -82,6 +82,48 @@
   mwd (multi (unmod (lctl) nop0) M-mwd)
   mwu (multi (unmod (lctl) nop0) M-mwu)
   mlft mlft
+)
+(deflayermap lmet-arizona
+  f (unmod (lmet) i)
+  v (multi (unmod (lmet) nop0) (multi y prtsc))
+  g (unmod (lmet) n)
+  b (unmod (lmet) l)
+  r d
+  e (unmod (lmet) esc)
+  d (unmod (lmet) k)
+  c (unmod (lmet) h)
+  s (unmod (lmet) p)
+  a (unmod (lmet) u)
+  z (unmod (lmet) m)
+  x (unmod (lmet) return)
+)
+
+(deflayermap arizona
+  lmet (multi lmet (layer-while-held lmet-arizona))
+)
+
+(deflayermap bg3
+  fw f17
+)
+
+(deflayermap yazi
+  ` esc
+)
+
+(deflayermap fortnite
+  d (fork d (multi (unmod (lmet) nop0) esc) (lmet))
+  lmet (multi lmet (layer-while-held lmet-fortnite))
+)
+
+(deflayermap lmet-fortnite
+  s (multi (unmod (lmet) nop0) 1)
+  c (multi (unmod (lmet) nop0) 2)
+  g (multi (unmod (lmet) nop0) 3)
+  v (multi (unmod (lmet) nop0) 4)
+  w (multi (unmod (lmet) nop0) 5)
+)
+(deflayermap gimp
+  ` return
 )
 
 (defalias

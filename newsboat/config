@@ -1,4 +1,5 @@
 #show-read-feeds no
+notify-program "notify-send"
 auto-reload yes
 reload-threads 16
 
@@ -6,14 +7,17 @@ external-url-viewer "urlscan -dc -r 'linkhandler {}'"
 
 bind a everywhere down
 bind e everywhere up
-bind a everywhere next articlelist
-bind e everywhere prev articlelist
+bind p article prev
+bind . article next
+bind f article,articlelist prev-feed
+bind o article,articlelist next-feed
+bind y everywhere open-search
 bind A everywhere next-feed articlelist
 bind E everywhere prev-feed articlelist
 bind G everywhere end
 bind g everywhere home
-bind o everywhere pagedown
-bind u everywhere pageup
+#bind o everywhere down
+#bind u everywhere up
 bind i everywhere open
 bind h everywhere quit
 bind r everywhere toggle-article-read
@@ -32,7 +36,7 @@ color info green black bold
 color article white default bold
 
 browser linkhandler
-macro . open-in-browser
+#macro . open-in-browser
 macro z set browser "qndl" ; open-in-browser ; set browser linkhandler
 macro k set browser "tsp yt-dlp --embed-metadata -xic -f bestaudio/best --restrict-filenames" ; open-in-browser ; set browser linkhandler
 macro v set browser "setsid -f mpv" ; open-in-browser ; set browser linkhandler

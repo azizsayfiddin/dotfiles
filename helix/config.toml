@@ -23,6 +23,7 @@ s = "append_mode"
 S = "insert_at_line_end"
 ";" = "command_mode"
 C-s = ":w"
+C-c = ":q"
 z = "find_till_char"
 
 [keys.normal.g]

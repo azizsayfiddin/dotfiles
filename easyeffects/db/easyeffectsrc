@@ -3,7 +3,7 @@ inputDevice=alsa_input.pci-0000_33_00.6.HiFi__Mic1__source
 visiblePage=pluginsPage
 
 [StreamOutputs]
-outputDevice=bluez_output.9C_05_67_ED_45_57.1
+outputDevice=alsa_output.pci-0000_33_00.6.HiFi__Speaker__sink
 plugins=convolver#0
 visiblePage=pluginsPage
 visiblePlugin=convolver#0
